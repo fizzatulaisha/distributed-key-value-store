@@ -20,14 +20,15 @@ class KeyValueStore:
         with self.lock:
             if key in self.data:
                 return {
-                    "status": "success",
-                    "value": self.data[key]
-                }
-
-            return {
-                "status": "error",
-                "message": "Key not found"
+                "status": "success",
+                "message": "Key retrieved successfully",
+                "value": self.data[key]
             }
+
+        return {
+            "status": "error",
+            "message": "Key not found"
+        }
 
     def delete(self, key):
         with self.lock:

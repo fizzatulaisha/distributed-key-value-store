@@ -68,7 +68,9 @@ def validate_request(message):
     if not isinstance(message, dict):
         return False
 
-    if not message.get("request_id"):
+    request_id = message.get("request_id")
+
+    if not isinstance(request_id, str) or not request_id.strip():
         return False
 
     operation = message.get("operation")
