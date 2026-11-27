@@ -60,6 +60,7 @@ def receive_message(sock):
     return message
 
 
+
 def validate_request(message):
     """
     Validate client requests before processing.
@@ -80,10 +81,11 @@ def validate_request(message):
 
     key = message.get("key")
 
-    if not isinstance(key, str) or not key:
+    if not isinstance(key, str) or not key.strip():
         return False
 
-    if operation == "SET" and "value" not in message:
-        return False
+    if operation == "SET":
+        if "value" not in message or message["value"] is None:
+            return False
 
     return True

@@ -1,3 +1,4 @@
+
 import socket
 import threading
 import sys
@@ -17,80 +18,75 @@ class StorageNode:
         self.port = port
         self.store = KeyValueStore()
 
-    
-def handle_client(self, conn, address):
-    print("Client connected:", address)
+    def handle_client(self, conn, address):
+        print("Client connected:", address)
 
-    with conn:
-        while True:
-            try:
-                # Receive one JSON request
-                request = receive_message(conn)
+        with conn:
+            while True:
+                try:
+                    request = receive_message(conn)
 
-                # Client disconnected
-                if request is None:
+                    if request is None:
+                        break
+
+                except (ValueError, ConnectionError) as error:
+                    response = {
+                        "request_id": None,
+                        "status": "error",
+                        "message": str(error),
+                        "node_id": self.node_id
+                    }
+
+                    try:
+                        send_message(conn, response)
+                    except OSError:
+                        pass
+
                     break
 
-            except (ValueError, ConnectionError) as error:
+                if not validate_request(request):
+                    response = {
+                        "request_id": request.get("request_id") if isinstance(request, dict) else None,
+                        "status": "error",
+                        "message": "Invalid request",
+                        "node_id": self.node_id
+                    }
+
+                    send_message(conn, response)
+                    continue
+
+                operation = request["operation"]
+                key = request["key"]
+                request_id = request["request_id"]
+
+                if operation == "SET":
+                    result = self.store.set(key, request["value"])
+
+                elif operation == "GET":
+                    result = self.store.get(key)
+
+                elif operation == "DELETE":
+                    result = self.store.delete(key)
+
                 response = {
-                    "request_id": None,
-                    "status": "error",
-                    "message": str(error),
+                    "request_id": request_id,
+                    "status": result["status"],
+                    "message": result.get("message", ""),
                     "node_id": self.node_id
                 }
+
+                if operation == "GET" and result["status"] == "success":
+                    response["message"] = "Key retrieved successfully"
+
+                if "value" in result:
+                    response["value"] = result["value"]
 
                 try:
                     send_message(conn, response)
                 except OSError:
-                    pass
+                    break
 
-                # Close connection after a protocol error
-                break
-
-            # Validate the received request
-            if not validate_request(request):
-                response = {
-                    "request_id": request.get("request_id"),
-                    "status": "error",
-                    "message": "Invalid request",
-                    "node_id": self.node_id
-                }
-
-                send_message(conn, response)
-                continue
-
-            operation = request["operation"]
-            key = request["key"]
-            request_id = request["request_id"]
-
-            # Perform the requested operation
-            if operation == "SET":
-                result = self.store.set(key, request["value"])
-
-            elif operation == "GET":
-                result = self.store.get(key)
-
-            elif operation == "DELETE":
-                result = self.store.delete(key)
-
-            # Prepare response
-            response = {
-                "request_id": request_id,
-                "status": result["status"],
-                "message": result.get("message", ""),
-                "node_id": self.node_id
-            }
-
-            if "value" in result:
-                response["value"] = result["value"]
-
-            # Send response to client
-            try:
-                send_message(conn, response)
-            except OSError:
-                break
-
-    print("Client disconnected:", address)
+        print("Client disconnected:", address)
 
     def start(self):
         server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
