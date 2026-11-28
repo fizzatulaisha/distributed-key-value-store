@@ -70,7 +70,6 @@ class ReplicationManager:
 
                 try:
                     response = future.result()
-
                     self.failure_handler.record_success(node_id)
 
                     if response.get("status") == "success":
@@ -99,22 +98,15 @@ class ReplicationManager:
             return {
                 "request_id": request["request_id"],
                 "status": "success",
-                "message": (
-                    f"{operation} completed on all storage nodes"
-                ),
+                "message": f"{operation} completed on all storage nodes",
                 "successful_nodes": successful_nodes,
                 "failed_nodes": []
             }
 
         return {
             "request_id": request["request_id"],
-            "status": (
-                "partial_failure"
-                if successful_nodes else "error"
-            ),
-            "message": (
-                f"{operation} did not complete on all storage nodes"
-            ),
+            "status": "partial_failure" if successful_nodes else "error",
+            "message": f"{operation} did not complete on all storage nodes",
             "successful_nodes": successful_nodes,
             "failed_nodes": failed_nodes
         }
@@ -124,7 +116,6 @@ class ReplicationManager:
         failed_nodes = []
 
         for node_id in self.node_ports:
-
             try:
                 response = self.send_to_node(node_id, request)
                 self.failure_handler.record_success(node_id)
@@ -141,10 +132,7 @@ class ReplicationManager:
                     })
 
             except Exception as error:
-                self.failure_handler.record_failure(
-                    node_id,
-                    error
-                )
+                self.failure_handler.record_failure(node_id, error)
 
                 failed_nodes.append({
                     "node_id": node_id,
@@ -166,4 +154,61 @@ class ReplicationManager:
                 "the available storage nodes"
             ),
             "failed_nodes": failed_nodes
+        }
+
+    def get_cluster_status(self, request):
+        node_statuses = []
+
+        with ThreadPoolExecutor(
+            max_workers=len(self.node_ports)
+        ) as executor:
+
+            futures = {
+                executor.submit(
+                    self.send_to_node,
+                    node_id,
+                    request
+                ): node_id
+                for node_id in self.node_ports
+            }
+
+            for future in as_completed(futures):
+                node_id = futures[future]
+
+                try:
+                    response = future.result()
+
+                    self.failure_handler.record_success(node_id)
+
+                    node_statuses.append({
+                        "node_id": node_id,
+                        "status": "available",
+                        "message": response.get("message", "")
+                    })
+
+                except Exception as error:
+                    self.failure_handler.record_failure(
+                        node_id,
+                        error
+                    )
+
+                    node_statuses.append({
+                        "node_id": node_id,
+                        "status": "unavailable",
+                        "message": str(error)
+                    })
+
+        available = sum(
+            1 for node in node_statuses
+            if node["status"] == "available"
+        )
+
+        return {
+            "request_id": request["request_id"],
+            "status": "success" if available == len(self.node_ports) else "partial_failure",
+            "message": f"{available}/{len(self.node_ports)} storage nodes available",
+            "nodes": sorted(
+                node_statuses,
+                key=lambda node: node["node_id"]
+            )
         }

@@ -1,21 +1,14 @@
 
 import json
 
-
-MAX_MESSAGE_SIZE = 1024 * 1024  # 1 MB
+MAX_MESSAGE_SIZE = 1024 * 1024
 
 
 def send_message(sock, message):
-    """
-    Convert a Python dictionary into JSON
-    and send it through a TCP socket.
-    """
-
     if not isinstance(message, dict):
         raise ValueError("Message must be a dictionary")
 
-    json_data = json.dumps(message)
-    encoded_data = json_data.encode("utf-8")
+    encoded_data = json.dumps(message).encode("utf-8")
 
     if len(encoded_data) > MAX_MESSAGE_SIZE:
         raise ValueError("Message is too large")
@@ -24,11 +17,6 @@ def send_message(sock, message):
 
 
 def receive_message(sock):
-    """
-    Receive one newline-delimited JSON message
-    from a TCP socket.
-    """
-
     received_data = bytearray()
 
     while True:
@@ -39,7 +27,6 @@ def receive_message(sock):
                 raise ConnectionError(
                     "Connection closed before message was complete"
                 )
-
             return None
 
         if chunk == b"\n":
@@ -51,10 +38,7 @@ def receive_message(sock):
             raise ValueError("Message is too large")
 
     try:
-        message = json.loads(
-            received_data.decode("utf-8")
-        )
-
+        message = json.loads(received_data.decode("utf-8"))
     except (UnicodeDecodeError, json.JSONDecodeError) as error:
         raise ValueError("Invalid JSON message") from error
 
@@ -65,10 +49,6 @@ def receive_message(sock):
 
 
 def validate_request(message):
-    """
-    Validate client requests before processing.
-    """
-
     if not isinstance(message, dict):
         return False
 
@@ -78,6 +58,9 @@ def validate_request(message):
         return False
 
     operation = message.get("operation")
+
+    if operation == "STATUS":
+        return True
 
     if operation not in ["SET", "GET", "DELETE"]:
         return False

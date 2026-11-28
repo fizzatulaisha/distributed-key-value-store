@@ -61,20 +61,28 @@ class StorageNode:
                     continue
 
                 operation = request["operation"]
-                key = request["key"]
                 request_id = request["request_id"]
 
-                if operation == "SET":
-                    result = self.store.set(
-                        key,
-                        request["value"]
-                    )
+                if operation == "STATUS":
+                    result = {
+                        "status": "success",
+                        "message": "Storage node is running"
+                    }
 
-                elif operation == "GET":
-                    result = self.store.get(key)
+                else:
+                    key = request["key"]
 
-                elif operation == "DELETE":
-                    result = self.store.delete(key)
+                    if operation == "SET":
+                        result = self.store.set(
+                            key,
+                            request["value"]
+                        )
+
+                    elif operation == "GET":
+                        result = self.store.get(key)
+
+                    elif operation == "DELETE":
+                        result = self.store.delete(key)
 
                 response = {
                     "request_id": request_id,

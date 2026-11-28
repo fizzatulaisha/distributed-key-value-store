@@ -19,6 +19,7 @@ class Coordinator:
         self.port = COORDINATOR_PORT
 
         self.failure_handler = FailureHandler()
+
         self.replication_manager = ReplicationManager(
             failure_handler=self.failure_handler
         )
@@ -34,6 +35,9 @@ class Coordinator:
 
         if operation == "GET":
             return self.handle_read(request)
+
+        if operation == "STATUS":
+            return self.replication_manager.get_cluster_status(request)
 
         return {
             "request_id": request.get("request_id"),
@@ -94,7 +98,6 @@ class Coordinator:
 
                 try:
                     send_message(conn, response)
-
                 except OSError:
                     break
 

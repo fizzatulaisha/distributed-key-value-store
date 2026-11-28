@@ -21,16 +21,14 @@ class Client:
         self.host = HOST
         self.port = COORDINATOR_PORT
 
-    def send_request(self, operation, key, value=None):
-        """
-        Create a request and communicate with Coordinator.
-        """
-
+    def send_request(self, operation, key=None, value=None):
         request = {
             "request_id": str(uuid.uuid4()),
-            "operation": operation,
-            "key": key
+            "operation": operation
         }
+
+        if key is not None:
+            request["key"] = key
 
         if operation == "SET":
             request["value"] = value
@@ -58,17 +56,12 @@ class Client:
                 return response
 
         except (OSError, ValueError, ConnectionError) as error:
-
             return {
                 "status": "error",
                 "message": f"Communication failed: {error}"
             }
 
     def process_command(self, command):
-        """
-        Interpret user commands and send requests.
-        """
-
         try:
             parts = shlex.split(command)
         except ValueError:
@@ -88,8 +81,15 @@ class Client:
             self.show_help()
             return
 
-        if operation == "SET":
+        if operation == "STATUS":
+            if len(parts) != 1:
+                print("Usage: STATUS")
+                return
 
+            key = None
+            value = None
+
+        elif operation == "SET":
             if len(parts) < 3:
                 print('Usage: SET key "value"')
                 return
@@ -98,7 +98,6 @@ class Client:
             value = " ".join(parts[2:])
 
         elif operation in ["GET", "DELETE"]:
-
             if len(parts) != 2:
                 print(f"Usage: {operation} key")
                 return
@@ -118,12 +117,7 @@ class Client:
 
         self.display_response(response)
 
-    
     def display_response(self, response):
-        """
-        Display Coordinator's response, including replication details.
-        """
-
         print("\n========== SERVER RESPONSE ==========")
 
         status = response.get("status", "error")
@@ -133,10 +127,21 @@ class Client:
         if "value" in response:
             print("Value:", response["value"])
 
+        if "nodes" in response:
+            print("\nStorage Node Status:")
+
+            for node in response["nodes"]:
+                print(
+                    f"  {node['node_id']}: "
+                    f"{node['status'].upper()} "
+                    f"- {node['message']}"
+                )
+
         successful_nodes = response.get("successful_nodes", [])
 
         if successful_nodes:
             print("\nSuccessful Storage Nodes:")
+
             for node in successful_nodes:
                 print(f"  + {node}")
 
@@ -144,6 +149,7 @@ class Client:
 
         if failed_nodes:
             print("\nFailed Storage Nodes:")
+
             for node in failed_nodes:
                 if isinstance(node, dict):
                     print(
@@ -156,16 +162,13 @@ class Client:
         print("=====================================\n")
 
     def show_help(self):
-        """
-        Display available commands.
-        """
-
         print("""
 Available Commands:
 
 SET key value       Store a key-value pair
 GET key             Retrieve a value
 DELETE key          Delete a key-value pair
+STATUS              Check storage node availability
 HELP                Display available commands
 EXIT                Close the client
 
@@ -174,13 +177,10 @@ Examples:
 SET name "Fizza tul Aisha"
 GET name
 DELETE name
+STATUS
         """)
 
     def start(self):
-        """
-        Start the interactive command-line client.
-        """
-
         print("================================")
         print("   DISTRIBUTED KEY-VALUE STORE")
         print("================================")
@@ -192,7 +192,6 @@ DELETE name
         print("Type EXIT to close the client.\n")
 
         while True:
-
             try:
                 command = input("KV-Store> ")
 
@@ -211,7 +210,5 @@ DELETE name
 
 
 if __name__ == "__main__":
-
     client = Client()
-
     client.start()
