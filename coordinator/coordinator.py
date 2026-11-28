@@ -8,6 +8,7 @@ from common.protocol import (
     receive_message,
     validate_request
 )
+
 from replication.replication import ReplicationManager
 from replication.failure_handler import FailureHandler
 
@@ -24,20 +25,28 @@ class Coordinator:
             failure_handler=self.failure_handler
         )
 
-        self.write_lock = threading.Lock()
+        self.write_lock = threading.RLock()
+        self.shutdown_event = threading.Event()
+
+        self.health_check_interval = 5
 
     def process_request(self, request):
         operation = request["operation"]
 
-        if operation in ("SET", "DELETE"):
+        if operation in ("SET", "DELETE", "GET", "STATUS"):
+
             with self.write_lock:
-                return self.handle_write(request)
 
-        if operation == "GET":
-            return self.handle_read(request)
+                if operation in ("SET", "DELETE"):
+                    return self.handle_write(request)
 
-        if operation == "STATUS":
-            return self.replication_manager.get_cluster_status(request)
+                if operation == "GET":
+                    return self.handle_read(request)
+
+                if operation == "STATUS":
+                    return self.replication_manager.get_cluster_status(
+                        request
+                    )
 
         return {
             "request_id": request.get("request_id"),
@@ -51,11 +60,38 @@ class Coordinator:
     def handle_read(self, request):
         return self.replication_manager.read(request)
 
+    # -------------------------------------------------
+    # AUTOMATIC BACKGROUND MONITOR
+    # -------------------------------------------------
+
+    def health_monitor(self):
+        print("[MONITOR] Automatic health monitoring started")
+
+        while not self.shutdown_event.is_set():
+
+            try:
+                with self.write_lock:
+                    self.replication_manager.health_check_and_recover()
+
+            except Exception as error:
+                print("[MONITOR ERROR]", error)
+
+            self.shutdown_event.wait(
+                self.health_check_interval
+            )
+
+        print("[MONITOR] Health monitoring stopped")
+
+    # -------------------------------------------------
+    # CLIENT CONNECTION
+    # -------------------------------------------------
+
     def handle_client(self, conn, address):
         print("Client connected:", address)
 
         with conn:
             while True:
+
                 try:
                     request = receive_message(conn)
 
@@ -88,20 +124,25 @@ class Coordinator:
                         response = self.process_request(request)
 
                     except Exception as error:
-                        print("Coordinator error:", error)
+                        print("[COORDINATOR ERROR]", error)
 
                         response = {
                             "request_id": request["request_id"],
                             "status": "error",
-                            "message": "Internal coordinator error"
+                            "message": str(error)
                         }
 
                 try:
                     send_message(conn, response)
+
                 except OSError:
                     break
 
         print("Client disconnected:", address)
+
+    # -------------------------------------------------
+    # SERVER START
+    # -------------------------------------------------
 
     def start(self):
         server = socket.socket(
@@ -122,6 +163,13 @@ class Coordinator:
             f"Coordinator started on {self.host}:{self.port}"
         )
 
+        monitor_thread = threading.Thread(
+            target=self.health_monitor,
+            daemon=True
+        )
+
+        monitor_thread.start()
+
         try:
             while True:
                 conn, address = server.accept()
@@ -138,6 +186,7 @@ class Coordinator:
             print("\nCoordinator shutting down...")
 
         finally:
+            self.shutdown_event.set()
             server.close()
 
 

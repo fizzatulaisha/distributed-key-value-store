@@ -17,7 +17,10 @@ class StorageNode:
         self.node_id = node_id
         self.host = host
         self.port = port
-        self.store = KeyValueStore()
+
+        self.store = KeyValueStore(
+            data_file=f"data/{node_id}.json"
+        )
 
     def handle_client(self, conn, address):
         print("Client connected:", address)
@@ -69,20 +72,35 @@ class StorageNode:
                         "message": "Storage node is running"
                     }
 
+                elif operation == "SNAPSHOT":
+                    result = {
+                        "status": "success",
+                        "message": "Snapshot created",
+                        "data": self.store.get_all_data()
+                    }
+
+                elif operation == "RESTORE":
+                    result = self.store.replace_all_data(
+                        request["data"]
+                    )
+
+                elif operation == "SET":
+                    result = self.store.set(
+                        request["key"],
+                        request["value"]
+                    )
+
+                elif operation == "GET":
+                    result = self.store.get(request["key"])
+
+                elif operation == "DELETE":
+                    result = self.store.delete(request["key"])
+
                 else:
-                    key = request["key"]
-
-                    if operation == "SET":
-                        result = self.store.set(
-                            key,
-                            request["value"]
-                        )
-
-                    elif operation == "GET":
-                        result = self.store.get(key)
-
-                    elif operation == "DELETE":
-                        result = self.store.delete(key)
+                    result = {
+                        "status": "error",
+                        "message": "Unsupported operation"
+                    }
 
                 response = {
                     "request_id": request_id,
@@ -93,6 +111,9 @@ class StorageNode:
 
                 if "value" in result:
                     response["value"] = result["value"]
+
+                if "data" in result:
+                    response["data"] = result["data"]
 
                 try:
                     send_message(conn, response)

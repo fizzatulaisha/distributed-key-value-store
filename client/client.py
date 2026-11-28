@@ -22,6 +22,7 @@ class Client:
         self.port = COORDINATOR_PORT
 
     def send_request(self, operation, key=None, value=None):
+
         request = {
             "request_id": str(uuid.uuid4()),
             "operation": operation
@@ -56,14 +57,17 @@ class Client:
                 return response
 
         except (OSError, ValueError, ConnectionError) as error:
+
             return {
                 "status": "error",
                 "message": f"Communication failed: {error}"
             }
 
     def process_command(self, command):
+
         try:
             parts = shlex.split(command)
+
         except ValueError:
             print("Invalid command syntax.")
             return
@@ -73,7 +77,7 @@ class Client:
 
         operation = parts[0].upper()
 
-        if operation in ["EXIT", "QUIT"]:
+        if operation in ("EXIT", "QUIT"):
             print("Exiting client...")
             return False
 
@@ -82,6 +86,7 @@ class Client:
             return
 
         if operation == "STATUS":
+
             if len(parts) != 1:
                 print("Usage: STATUS")
                 return
@@ -90,6 +95,7 @@ class Client:
             value = None
 
         elif operation == "SET":
+
             if len(parts) < 3:
                 print('Usage: SET key "value"')
                 return
@@ -97,7 +103,8 @@ class Client:
             key = parts[1]
             value = " ".join(parts[2:])
 
-        elif operation in ["GET", "DELETE"]:
+        elif operation in ("GET", "DELETE"):
+
             if len(parts) != 2:
                 print(f"Usage: {operation} key")
                 return
@@ -118,10 +125,14 @@ class Client:
         self.display_response(response)
 
     def display_response(self, response):
+
         print("\n========== SERVER RESPONSE ==========")
 
-        status = response.get("status", "error")
-        print("Status:", status.upper())
+        print(
+            "Status:",
+            response.get("status", "error").upper()
+        )
+
         print("Message:", response.get("message", ""))
 
         if "value" in response:
@@ -133,42 +144,50 @@ class Client:
             for node in response["nodes"]:
                 print(
                     f"  {node['node_id']}: "
-                    f"{node['status'].upper()} "
-                    f"- {node['message']}"
+                    f"{node['status'].upper()}"
                 )
 
-        successful_nodes = response.get("successful_nodes", [])
+                if node.get("last_error"):
+                    print("    Error:", node["last_error"])
 
-        if successful_nodes:
-            print("\nSuccessful Storage Nodes:")
+        if response.get("successful_nodes"):
+            print("\nSuccessful Nodes:")
 
-            for node in successful_nodes:
-                print(f"  + {node}")
+            for node in response["successful_nodes"]:
+                print("  +", node)
 
-        failed_nodes = response.get("failed_nodes", [])
+        if response.get("failed_nodes"):
+            print("\nFailed Nodes:")
 
-        if failed_nodes:
-            print("\nFailed Storage Nodes:")
+            for node in response["failed_nodes"]:
+                print(
+                    f"  - {node.get('node_id')}: "
+                    f"{node.get('error')}"
+                )
 
-            for node in failed_nodes:
-                if isinstance(node, dict):
-                    print(
-                        f"  - {node.get('node_id')}: "
-                        f"{node.get('error')}"
-                    )
-                else:
-                    print(f"  - {node}")
+        if response.get("repaired_nodes"):
+            print("\nRead Repair Completed:")
+
+            for node in response["repaired_nodes"]:
+                print("  +", node)
+
+        if response.get("inconsistent_nodes"):
+            print("\nWarning: Different values found on:")
+
+            for node in response["inconsistent_nodes"]:
+                print("  -", node)
 
         print("=====================================\n")
 
     def show_help(self):
+
         print("""
 Available Commands:
 
 SET key value       Store a key-value pair
 GET key             Retrieve a value
 DELETE key          Delete a key-value pair
-STATUS              Check storage node availability
+STATUS              Check storage node health
 HELP                Display available commands
 EXIT                Close the client
 
@@ -181,17 +200,19 @@ STATUS
         """)
 
     def start(self):
+
         print("================================")
         print("   DISTRIBUTED KEY-VALUE STORE")
         print("================================")
 
-        print("Connected coordinator address:")
+        print("Coordinator address:")
         print(f"{self.host}:{self.port}")
 
         print("\nType HELP to see available commands.")
         print("Type EXIT to close the client.\n")
 
         while True:
+
             try:
                 command = input("KV-Store> ")
 

@@ -59,11 +59,19 @@ def validate_request(message):
 
     operation = message.get("operation")
 
-    if operation == "STATUS":
+    allowed_operations = {
+        "SET", "GET", "DELETE",
+        "STATUS", "SNAPSHOT", "RESTORE"
+    }
+
+    if operation not in allowed_operations:
+        return False
+
+    if operation in ("STATUS", "SNAPSHOT"):
         return True
 
-    if operation not in ["SET", "GET", "DELETE"]:
-        return False
+    if operation == "RESTORE":
+        return isinstance(message.get("data"), dict)
 
     key = message.get("key")
 
