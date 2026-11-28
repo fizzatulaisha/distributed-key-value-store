@@ -81,4 +81,14 @@ def validate_request(message):
     if operation == "SET" and "value" not in message:
         return False
 
+    if operation in ("SET", "DELETE") and "version" in message:
+        version = message["version"]
+
+        if (
+            not isinstance(version, int)
+            or isinstance(version, bool)
+            or version < 1
+        ):
+            return False
+
     return True

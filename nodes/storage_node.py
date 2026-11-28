@@ -76,7 +76,7 @@ class StorageNode:
                     result = {
                         "status": "success",
                         "message": "Snapshot created",
-                        "data": self.store.get_all_data()
+                        "data": self.store.get_snapshot()
                     }
 
                 elif operation == "RESTORE":
@@ -87,14 +87,18 @@ class StorageNode:
                 elif operation == "SET":
                     result = self.store.set(
                         request["key"],
-                        request["value"]
+                        request["value"],
+                        request.get("version")
                     )
 
                 elif operation == "GET":
                     result = self.store.get(request["key"])
 
                 elif operation == "DELETE":
-                    result = self.store.delete(request["key"])
+                    result = self.store.delete(
+                        request["key"],
+                        request.get("version")
+                    )
 
                 else:
                     result = {
@@ -111,6 +115,12 @@ class StorageNode:
 
                 if "value" in result:
                     response["value"] = result["value"]
+
+                if "version" in result:
+                    response["version"] = result["version"]
+
+                if "deleted" in result:
+                    response["deleted"] = result["deleted"]
 
                 if "data" in result:
                     response["data"] = result["data"]
