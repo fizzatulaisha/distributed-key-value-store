@@ -11,11 +11,16 @@ def send_message(sock, message):
     and send it through a TCP socket.
     """
 
+    if not isinstance(message, dict):
+        raise ValueError("Message must be a dictionary")
+
     json_data = json.dumps(message)
+    encoded_data = json_data.encode("utf-8")
 
-    encoded_data = (json_data + "\n").encode("utf-8")
+    if len(encoded_data) > MAX_MESSAGE_SIZE:
+        raise ValueError("Message is too large")
 
-    sock.sendall(encoded_data)
+    sock.sendall(encoded_data + b"\n")
 
 
 def receive_message(sock):
@@ -27,7 +32,6 @@ def receive_message(sock):
     received_data = bytearray()
 
     while True:
-
         chunk = sock.recv(1)
 
         if not chunk:
@@ -80,7 +84,7 @@ def validate_request(message):
 
     key = message.get("key")
 
-    if not isinstance(key, str) or not key:
+    if not isinstance(key, str) or not key.strip():
         return False
 
     if operation == "SET" and "value" not in message:
