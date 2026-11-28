@@ -118,21 +118,42 @@ class Client:
 
         self.display_response(response)
 
+    
     def display_response(self, response):
         """
-        Display Coordinator's response.
+        Display Coordinator's response, including replication details.
         """
 
-        print("\n--- Server Response ---")
+        print("\n========== SERVER RESPONSE ==========")
 
-        print("Status:", response.get("status", "error"))
-
+        status = response.get("status", "error")
+        print("Status:", status.upper())
         print("Message:", response.get("message", ""))
 
         if "value" in response:
             print("Value:", response["value"])
 
-        print("-----------------------\n")
+        successful_nodes = response.get("successful_nodes", [])
+
+        if successful_nodes:
+            print("\nSuccessful Storage Nodes:")
+            for node in successful_nodes:
+                print(f"  + {node}")
+
+        failed_nodes = response.get("failed_nodes", [])
+
+        if failed_nodes:
+            print("\nFailed Storage Nodes:")
+            for node in failed_nodes:
+                if isinstance(node, dict):
+                    print(
+                        f"  - {node.get('node_id')}: "
+                        f"{node.get('error')}"
+                    )
+                else:
+                    print(f"  - {node}")
+
+        print("=====================================\n")
 
     def show_help(self):
         """
