@@ -60,25 +60,28 @@ def test_client(client_number):
         print("Client", client_number, "Error:", e)
 
 
-threads = []
+def main():
 
-# Create 10 clients
-for i in range(1, 11):
+    threads = []
 
-    t = threading.Thread(target=test_client, args=(i,))
-    threads.append(t)
+    # Create 10 clients
+    for i in range(1, 11):
+
+        t = threading.Thread(target=test_client, args=(i,))
+        threads.append(t)
+
+    # Start all clients
+    for t in threads:
+        t.start()
+
+    # Wait for all clients
+    for t in threads:
+        t.join()
+
+    print("\nTotal clients:", len(results))
+    print("Successful clients:", results.count(True))
+    print("Failed clients:", results.count(False))
 
 
-# Start all clients
-for t in threads:
-    t.start()
-
-
-# Wait for all clients
-for t in threads:
-    t.join()
-
-
-print("\nTotal clients:", len(results))
-print("Successful clients:", results.count(True))
-print("Failed clients:", results.count(False))
+if __name__ == "__main__":
+    main()

@@ -1,5 +1,6 @@
 
 # Import required libraries
+import threading
 import unittest
 import socket
 
@@ -217,16 +218,45 @@ class TestMessageCommunication(unittest.TestCase):
 
 class TestMessageSize(unittest.TestCase):
 
-    # Test 17: Message exceeding 1 MB should be rejected
     def test_message_too_large(self):
+
         sender, receiver = socket.socketpair()
 
+        errors = []
+
+        def read_message():
+            try:
+                receive_message(receiver)
+            except Exception as error:
+                errors.append(error)
+
         try:
-            large_message = b"a" * (MAX_MESSAGE_SIZE + 1)
+            receiver_thread = threading.Thread(
+                target=read_message
+            )
+
+            receiver_thread.start()
+
+            large_message = (
+                b"a" * (MAX_MESSAGE_SIZE + 1)
+                + b"\n"
+            )
+
             sender.sendall(large_message)
 
-            with self.assertRaises(ValueError):
-                receive_message(receiver)
+            receiver_thread.join(timeout=5)
+
+            self.assertFalse(
+                receiver_thread.is_alive(),
+                "Receiver thread timed out"
+            )
+
+            self.assertEqual(len(errors), 1)
+
+            self.assertIsInstance(
+                errors[0],
+                ValueError
+            )
 
         finally:
             sender.close()
