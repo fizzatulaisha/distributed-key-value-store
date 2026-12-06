@@ -2,41 +2,48 @@
 import socket
 import json
 
-client = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
-client.connect(("127.0.0.1", 8001))
+def main():
 
-file = client.makefile("r")
+    client = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
-# SET request
-request = {
-    "request_id": "1",
-    "operation": "SET",
-    "key": "name",
-    "value": "Haiqa"
-}
+    client.connect(("127.0.0.1", 8001))
 
-client.sendall((json.dumps(request) + "\n").encode())
-print("SET Response:", file.readline())
+    file = client.makefile("r")
 
-# GET request
-request = {
-    "request_id": "2",
-    "operation": "GET",
-    "key": "name"
-}
+    # SET request
+    request = {
+        "request_id": "1",
+        "operation": "SET",
+        "key": "name",
+        "value": "Haiqa"
+    }
 
-client.sendall((json.dumps(request) + "\n").encode())
-print("GET Response:", file.readline())
+    client.sendall((json.dumps(request) + "\n").encode())
+    print("SET Response:", file.readline())
 
-# DELETE request
-request = {
-    "request_id": "3",
-    "operation": "DELETE",
-    "key": "name"
-}
+    # GET request
+    request = {
+        "request_id": "2",
+        "operation": "GET",
+        "key": "name"
+    }
 
-client.sendall((json.dumps(request) + "\n").encode())
-print("DELETE Response:", file.readline())
+    client.sendall((json.dumps(request) + "\n").encode())
+    print("GET Response:", file.readline())
 
-client.close()
+    # DELETE request
+    request = {
+        "request_id": "3",
+        "operation": "DELETE",
+        "key": "name"
+    }
+
+    client.sendall((json.dumps(request) + "\n").encode())
+    print("DELETE Response:", file.readline())
+
+    client.close()
+
+
+if __name__ == "__main__":
+    main()

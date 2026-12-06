@@ -4,6 +4,7 @@ import sys
 import time
 import csv
 import uuid
+import socket
 import statistics
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -27,13 +28,11 @@ REQUESTS_PER_CLIENT = 20
 
 FAILURE_REQUESTS = 30
 
-# Store benchmark results in the reports folder
 REPORT_DIR = os.path.join(PROJECT_ROOT, "reports")
 os.makedirs(REPORT_DIR, exist_ok=True)
 
 CSV_FILE = os.path.join(REPORT_DIR, "benchmark_results.csv")
 
-# Store individual request results
 RESULTS = []
 
 
@@ -58,16 +57,18 @@ def measure_request(operation, key, value=None, benchmark_name=""):
 
     end_time = time.perf_counter()
 
-    # Calculate response time in milliseconds
     response_time = (end_time - start_time) * 1000
 
-    # Read status returned by the coordinator
     if isinstance(response, dict):
         status = str(response.get("status", "unknown")).lower()
         message = str(response.get("message", ""))
+        successful_nodes = response.get("successful_nodes", [])
+        failed_nodes = response.get("failed_nodes", [])
     else:
         status = "invalid_response"
         message = "Server returned an invalid response"
+        successful_nodes = []
+        failed_nodes = []
 
     result = {
         "benchmark": benchmark_name,
@@ -75,7 +76,9 @@ def measure_request(operation, key, value=None, benchmark_name=""):
         "key": key,
         "response_time_ms": round(response_time, 3),
         "status": status,
-        "message": message
+        "message": message,
+        "successful_nodes": successful_nodes,
+        "failed_nodes": failed_nodes
     }
 
     RESULTS.append(result)
@@ -135,6 +138,7 @@ def display_summary(name, results):
     print(f"Throughput: {throughput:.2f} requests/second")
 
     print("\nResponse Status Breakdown:")
+
     for status, count in Counter(
         item["status"] for item in results
     ).items():
@@ -143,7 +147,6 @@ def display_summary(name, results):
 
 # ==========================================================
 # 1. WRITE BENCHMARK
-# Measures SET operation performance
 # ==========================================================
 
 def benchmark_write():
@@ -170,8 +173,6 @@ def benchmark_write():
 
 # ==========================================================
 # 2. READ BENCHMARK
-# Measures GET operation performance
-# First stores keys, then retrieves them
 # ==========================================================
 
 def benchmark_read():
@@ -180,7 +181,6 @@ def benchmark_read():
 
     keys = []
 
-    # Create keys before measuring GET performance
     for number in range(READ_REQUESTS):
 
         key = f"benchmark_read_{uuid.uuid4().hex}"
@@ -213,8 +213,6 @@ def benchmark_read():
 
 # ==========================================================
 # 3. CONCURRENCY BENCHMARK
-# Measures performance with multiple simultaneous clients
-# Each worker creates its own Client connection
 # ==========================================================
 
 def concurrent_worker(client_number):
@@ -272,11 +270,6 @@ def benchmark_concurrency():
 
 # ==========================================================
 # 4. FAILURE BENCHMARK
-# Measures requests while one storage node is unavailable
-#
-# IMPORTANT:
-# Manually stop ONE storage node before continuing.
-# This script does not stop or restart storage nodes.
 # ==========================================================
 
 def benchmark_failure():
@@ -285,17 +278,79 @@ def benchmark_failure():
     print("FAILURE BENCHMARK")
     print("=" * 50)
 
-    print("Make sure ONE storage node is stopped.")
-    print("Keep the coordinator and remaining nodes running.")
-
     choice = input(
-        "\nIs one storage node stopped? (yes/no): "
+        "\nIs any storage node stopped? (yes/no): "
     ).strip().lower()
+
+    if choice in ("no", "n"):
+
+        print("\nNo storage node is stopped.")
+        print("Failure benchmark skipped.")
+        return
 
     if choice not in ("yes", "y"):
 
+        print("\nInvalid choice.")
         print("Failure benchmark skipped.")
         return
+
+    ports = input(
+        "\nEnter stopped node port(s), separated by commas "
+        "(8001, 8002, 8003): "
+    ).strip()
+
+    selected_ports = [port.strip() for port in ports.split(",")]
+
+    valid_ports = ("8001", "8002", "8003")
+
+    if (
+        not selected_ports
+        or any(port not in valid_ports for port in selected_ports)
+        or len(selected_ports) != len(set(selected_ports))
+    ):
+
+        print("\nInvalid ports.")
+        print("Use 8001, 8002, or 8003 without duplicates.")
+        print("Failure benchmark cancelled.")
+        return
+
+    stopped_ports = []
+    running_ports = []
+
+    print("\nChecking selected storage nodes...")
+
+    for port in selected_ports:
+
+        try:
+
+            connection = socket.create_connection(
+                ("127.0.0.1", int(port)),
+                timeout=2
+            )
+
+            connection.close()
+
+            running_ports.append(port)
+
+        except OSError:
+
+            stopped_ports.append(port)
+
+    for port in selected_ports:
+
+        if port in stopped_ports:
+            print(f"Node on port {port}: DOWN")
+        else:
+            print(f"Node on port {port}: RUNNING")
+
+    if running_ports:
+
+        print("\nSome selected nodes are still running.")
+        print("Stop them before starting the failure benchmark.")
+        print("Failure benchmark cancelled.")
+        return
+
+    print("\nAll selected nodes are confirmed DOWN.")
 
     print("\nSending requests during node failure...")
 
@@ -316,6 +371,36 @@ def benchmark_failure():
 
     display_summary("FAILURE BENCHMARK", results)
 
+    detected = sum(
+        1 for item in results
+        if (
+            "partial" in item["status"]
+            or len(item["failed_nodes"]) > 0
+        )
+    )
+
+    print("\nFailure Detection Results:")
+    print(f"Stopped Nodes Tested: {len(stopped_ports)}")
+    print(f"Requests detecting node failure: {detected}/{len(results)}")
+
+    if results:
+
+        print("\nSample Response:")
+        print("Successful Nodes:", results[0]["successful_nodes"])
+        print("Failed Nodes:", results[0]["failed_nodes"])
+
+    if detected == len(results):
+
+        print("\nNode failure was detected in all requests.")
+
+    elif detected > 0:
+
+        print("\nNode failure was detected in some requests.")
+
+    else:
+
+        print("\nWARNING: No node failure was reported by the coordinator.")
+
 
 # ==========================================================
 # SAVE ALL RESULTS TO CSV
@@ -333,7 +418,9 @@ def save_results():
         "key",
         "response_time_ms",
         "status",
-        "message"
+        "message",
+        "successful_nodes",
+        "failed_nodes"
     ]
 
     with open(
@@ -357,7 +444,6 @@ def save_results():
 
 # ==========================================================
 # MAIN FUNCTION
-# Runs all four benchmarks
 # ==========================================================
 
 def main():
