@@ -1,401 +1,398 @@
-benchmark,operation,key,response_time_ms,status,message
-Write,SET,benchmark_write_80c9a0311f35453bb8dd53db95bab34d,63.542,success,SET completed on all storage nodes
-Write,SET,benchmark_write_8bad313083574ad689402a0ce52484bf,61.022,success,SET completed on all storage nodes
-Write,SET,benchmark_write_c931cb06b6dd4427b2a81c9cb7cfe382,57.439,success,SET completed on all storage nodes
-Write,SET,benchmark_write_32c6fd03f7bf4e04a9d7194a5d9410c4,67.085,success,SET completed on all storage nodes
-Write,SET,benchmark_write_b6e988e7bd38439fae7a84f8e963958a,50.338,success,SET completed on all storage nodes
-Write,SET,benchmark_write_13b4041f2c1640b1a366a61f56541878,41.902,success,SET completed on all storage nodes
-Write,SET,benchmark_write_bc6de5dc707f405297f7003e4ecc6a9b,42.341,success,SET completed on all storage nodes
-Write,SET,benchmark_write_b36fb93d7c004992ba8487aa74bab124,42.025,success,SET completed on all storage nodes
-Write,SET,benchmark_write_1b94a7b8068b4e6a9085000dbc95494e,49.866,success,SET completed on all storage nodes
-Write,SET,benchmark_write_e5395c20bece4fc5ae8e2668fffa9d50,42.779,success,SET completed on all storage nodes
-Write,SET,benchmark_write_5cc3dff8cac94875b382564b9647e533,37.236,success,SET completed on all storage nodes
-Write,SET,benchmark_write_696bfbad85614c4798f28a81ef911a37,42.953,success,SET completed on all storage nodes
-Write,SET,benchmark_write_bedf983ab84542dcb04c6b47a00ce9a4,54.728,success,SET completed on all storage nodes
-Write,SET,benchmark_write_94fc1fbc40274300a9b6439ddeb427ea,48.256,success,SET completed on all storage nodes
-Write,SET,benchmark_write_f5ae1fec41f94a2a82b4a78c24b08703,38.1,success,SET completed on all storage nodes
-Write,SET,benchmark_write_e19db6ca420b4173aade4544d16b4d79,32.931,success,SET completed on all storage nodes
-Write,SET,benchmark_write_b65017dcc99640368d8024d2790e9bb2,28.66,success,SET completed on all storage nodes
-Write,SET,benchmark_write_2d3c4be5e46741398250d6134b1e3846,50.86,success,SET completed on all storage nodes
-Write,SET,benchmark_write_52696fa9bfce43d18359630e79d2b80f,47.002,success,SET completed on all storage nodes
-Write,SET,benchmark_write_cbb899b110784856b12c7b684d1c6ab5,39.42,success,SET completed on all storage nodes
-Write,SET,benchmark_write_83d90ea3d9194f14ac708c27a57f59db,45.168,success,SET completed on all storage nodes
-Write,SET,benchmark_write_a97fba1c80be4d1fbcdbfc0f5d9d42fe,50.71,success,SET completed on all storage nodes
-Write,SET,benchmark_write_3027f3ef9b63493fadeed9fc1be800f4,32.195,success,SET completed on all storage nodes
-Write,SET,benchmark_write_4dd9a3c395f74c7da1bc70c8dcd63a4c,51.51,success,SET completed on all storage nodes
-Write,SET,benchmark_write_b6fc988c2e79441bb0b5852624cd6f59,48.664,success,SET completed on all storage nodes
-Write,SET,benchmark_write_842adc0de7374f7f8f1a87894e364e1d,46.002,success,SET completed on all storage nodes
-Write,SET,benchmark_write_e48a4cacb80342408594932cfd455677,40.493,success,SET completed on all storage nodes
-Write,SET,benchmark_write_14e516b3ab524a1696e2b9d54375707d,52.135,success,SET completed on all storage nodes
-Write,SET,benchmark_write_92263acba006433aa96b03cc61d21b6e,47.389,success,SET completed on all storage nodes
-Write,SET,benchmark_write_15efd1df6a164dda9b03d488edb9cd35,43.03,success,SET completed on all storage nodes
-Write,SET,benchmark_write_0501b96ecba04534937526c2461f87de,37.035,success,SET completed on all storage nodes
-Write,SET,benchmark_write_e5b20839e30248b399b56f253a0b6a52,38.646,success,SET completed on all storage nodes
-Write,SET,benchmark_write_eb02cdca2de046caacd1684d6f22f135,54.117,success,SET completed on all storage nodes
-Write,SET,benchmark_write_650711c6f4214aa09f8bdaa314740804,52.932,success,SET completed on all storage nodes
-Write,SET,benchmark_write_812c06d3bd3b4a728f0b8ca307549dde,32.968,success,SET completed on all storage nodes
-Write,SET,benchmark_write_a9bd1b41932441ea96491627f92d1350,27.097,success,SET completed on all storage nodes
-Write,SET,benchmark_write_1b07c577024d479493aadb89d4d1a570,34.263,success,SET completed on all storage nodes
-Write,SET,benchmark_write_29c07df2eb9848969979ae655c90be10,33.286,success,SET completed on all storage nodes
-Write,SET,benchmark_write_a6bf4c999d4d46b4844a22c5361bf033,38.152,success,SET completed on all storage nodes
-Write,SET,benchmark_write_c771af0d73a84e3ca0fc125250d9f06a,22.101,success,SET completed on all storage nodes
-Write,SET,benchmark_write_0766b07b1f9644e695f32f8920425b46,32.776,success,SET completed on all storage nodes
-Write,SET,benchmark_write_e532b1c8781041e0a06aedb43942655e,36.347,success,SET completed on all storage nodes
-Write,SET,benchmark_write_c9c7a9bd19184479993047d04646156b,24.628,success,SET completed on all storage nodes
-Write,SET,benchmark_write_071e96a6334f44da90e233bff2c95911,41.518,success,SET completed on all storage nodes
-Write,SET,benchmark_write_ca9965db4a4743308f818a823fd04567,42.582,success,SET completed on all storage nodes
-Write,SET,benchmark_write_45507b66eb634b57b6f9c9c1c6cf3720,45.216,success,SET completed on all storage nodes
-Write,SET,benchmark_write_f13ef9f0348f46a0b4a0ae1fb1848d99,51.384,success,SET completed on all storage nodes
-Write,SET,benchmark_write_7b1560e0c2b84682a6045d831f48836a,34.255,success,SET completed on all storage nodes
-Write,SET,benchmark_write_65e7058687c74e05b68258a7e7e9ef21,24.43,success,SET completed on all storage nodes
-Write,SET,benchmark_write_34c04cf422a74e938c87af17248b9982,21.138,success,SET completed on all storage nodes
-Write,SET,benchmark_write_73995ba059b7478fbcaf95c23ecdcc46,43.97,success,SET completed on all storage nodes
-Write,SET,benchmark_write_896cfb5fc67c46df8a4d3e3b7e83037e,26.301,success,SET completed on all storage nodes
-Write,SET,benchmark_write_0651d79d684c41b3ba6b354796a7f375,43.63,success,SET completed on all storage nodes
-Write,SET,benchmark_write_39bf490b5a75401ba8c704d361d1ebd6,58.169,success,SET completed on all storage nodes
-Write,SET,benchmark_write_5d8896c89be8469f882919b1e7c8a6ae,51.981,success,SET completed on all storage nodes
-Write,SET,benchmark_write_489e3b0a36ac4c919ca530a922e4fcef,33.822,success,SET completed on all storage nodes
-Write,SET,benchmark_write_cd35ec95dd5c484db7b057d2a3642d19,25.124,success,SET completed on all storage nodes
-Write,SET,benchmark_write_7a87176c16fa4f0994248f9e38836891,45.376,success,SET completed on all storage nodes
-Write,SET,benchmark_write_3133c88d1ccb4338b4e635c29ad26ee0,52.335,success,SET completed on all storage nodes
-Write,SET,benchmark_write_a80d313b6ff44ff9bd2e399e51cb524b,54.084,success,SET completed on all storage nodes
-Write,SET,benchmark_write_c4b0961ac7bc4f0bbe438bbd3fc4ee6f,46.43,success,SET completed on all storage nodes
-Write,SET,benchmark_write_182ec8c221514944994a609dfc4a46b8,51.501,success,SET completed on all storage nodes
-Write,SET,benchmark_write_ddda0aa6338041999f505fb33d546a82,34.217,success,SET completed on all storage nodes
-Write,SET,benchmark_write_8e42204f898a48359477c5d6382d10f9,38.747,success,SET completed on all storage nodes
-Write,SET,benchmark_write_6c6f126899714f07979bb09513939da2,20.715,success,SET completed on all storage nodes
-Write,SET,benchmark_write_4a8493f05b1a48a79a708a10c0a22d9e,40.815,success,SET completed on all storage nodes
-Write,SET,benchmark_write_141e47d4046741fd8d99ad01dd7cb1bb,50.541,success,SET completed on all storage nodes
-Write,SET,benchmark_write_aaeb23d538e94041a2a03bd331afdf06,28.934,success,SET completed on all storage nodes
-Write,SET,benchmark_write_0aa38f1998924c619dda04152f531129,42.98,success,SET completed on all storage nodes
-Write,SET,benchmark_write_744f296c5aad43b68fae57b19e42c397,57.306,success,SET completed on all storage nodes
-Write,SET,benchmark_write_1c10c53619494eb2838b52a33b1e2bbb,30.479,success,SET completed on all storage nodes
-Write,SET,benchmark_write_0efef4fe184041eab5e203a55a39ff72,39.519,success,SET completed on all storage nodes
-Write,SET,benchmark_write_e7d6990e9dd6445fa1a5e1e78ff6d241,25.836,success,SET completed on all storage nodes
-Write,SET,benchmark_write_4345fafbd05548c9b2676eff9cd20401,32.372,success,SET completed on all storage nodes
-Write,SET,benchmark_write_2c74be49198b4d76a0360704d6e30d2a,24.064,success,SET completed on all storage nodes
-Write,SET,benchmark_write_503f173d8ee64705bb5dbdd105e79311,22.618,success,SET completed on all storage nodes
-Write,SET,benchmark_write_4c090f7d5eca4d02b0872efe39234c18,23.279,success,SET completed on all storage nodes
-Write,SET,benchmark_write_400ee7ce1f5f44329fbb5f334d60b4c3,58.618,success,SET completed on all storage nodes
-Write,SET,benchmark_write_71805062bb15482d89932d903022494e,46.784,success,SET completed on all storage nodes
-Write,SET,benchmark_write_ff42add188794d7c9128977a6e4ca592,32.253,success,SET completed on all storage nodes
-Write,SET,benchmark_write_2dca60d10cdd4a1ab0dd6ff80c05e422,39.261,success,SET completed on all storage nodes
-Write,SET,benchmark_write_b5e16fad46cd48d9b9b9eaa065183410,54.451,success,SET completed on all storage nodes
-Write,SET,benchmark_write_1e7dd09cbd8d47ea8ece51c647bb155e,57.642,success,SET completed on all storage nodes
-Write,SET,benchmark_write_53a31248b7a242b1a6579d8d559dd025,42.017,success,SET completed on all storage nodes
-Write,SET,benchmark_write_56cc5ad2410148caaaf9f6bad0a202f8,20.15,success,SET completed on all storage nodes
-Write,SET,benchmark_write_090212199ac9497b8093099fd020a8ae,20.3,success,SET completed on all storage nodes
-Write,SET,benchmark_write_6ed6eecab9064efaa0b2028e81877d5a,50.225,success,SET completed on all storage nodes
-Write,SET,benchmark_write_1997d9e877fc46d7a985781367595733,34.166,success,SET completed on all storage nodes
-Write,SET,benchmark_write_7b6d8be33e7f40bf932c597e3cd6ed84,32.487,success,SET completed on all storage nodes
-Write,SET,benchmark_write_9b3f4c524a2a4627907bfba5a857c5c6,34.035,success,SET completed on all storage nodes
-Write,SET,benchmark_write_cb3bb8dd0428451b98af69b12c8dc289,36.281,success,SET completed on all storage nodes
-Write,SET,benchmark_write_31599531933747d1bbd6b433f2bca043,67.644,success,SET completed on all storage nodes
-Write,SET,benchmark_write_266cc32996824fa7a7f8e1ee8bc077ea,41.492,success,SET completed on all storage nodes
-Write,SET,benchmark_write_04621b786f7946ca91f06d41e5665292,28.941,success,SET completed on all storage nodes
-Write,SET,benchmark_write_111e44c2e97e4214a47587682f7f25fb,62.276,success,SET completed on all storage nodes
-Write,SET,benchmark_write_0e37c77978ec48d4a4b86a2b750c8747,33.886,success,SET completed on all storage nodes
-Write,SET,benchmark_write_a878b36014b34d408aec803b77cfa3da,41.809,success,SET completed on all storage nodes
-Write,SET,benchmark_write_528fd70c61e2475a98d0d5b3f034cb02,45.924,success,SET completed on all storage nodes
-Write,SET,benchmark_write_5cb7657df80a49bfbd34fe4335503d2d,41.771,success,SET completed on all storage nodes
-Write,SET,benchmark_write_510fcf0e528f4ac1bb9925b3817d68d6,53.209,success,SET completed on all storage nodes
-Read,GET,benchmark_read_30620dfb04c74319a7dfb72fb0ccea33,61.698,success,Key retrieved successfully
-Read,GET,benchmark_read_1d7ac953cf304bf9b64d8af63c9cea8d,6.82,success,Key retrieved successfully
-Read,GET,benchmark_read_6df60800d21043f3ae3d1b14804d1710,41.401,success,Key retrieved successfully
-Read,GET,benchmark_read_188bd2849aa44c8d85ecbc588dbbdf12,18.062,success,Key retrieved successfully
-Read,GET,benchmark_read_a40e69954cdd435a929bd6314dc4b6c4,35.63,success,Key retrieved successfully
-Read,GET,benchmark_read_faf93d61d17e49d98cf509667323dfda,35.73,success,Key retrieved successfully
-Read,GET,benchmark_read_be79dee111374a64b2176726b3c20d01,58.846,success,Key retrieved successfully
-Read,GET,benchmark_read_331f1880ef7d4683aeada256ca0233e3,33.079,success,Key retrieved successfully
-Read,GET,benchmark_read_1353f2c126484680827afad11cf4a672,54.559,success,Key retrieved successfully
-Read,GET,benchmark_read_89c1c15d1d22404c9a0585d6934228bb,37.771,success,Key retrieved successfully
-Read,GET,benchmark_read_ccbb59324335408fab40fcf8fbae5ad1,59.859,success,Key retrieved successfully
-Read,GET,benchmark_read_bbad66ac1af54c65aa5342e2029429d4,46.885,success,Key retrieved successfully
-Read,GET,benchmark_read_50865bb1949a402a9b3c20d720b13ddb,41.019,success,Key retrieved successfully
-Read,GET,benchmark_read_49d9d040223a4ec1a8d71309a4c3996f,21.162,success,Key retrieved successfully
-Read,GET,benchmark_read_ddb4849b8c1c48d18e16ef6b4caa9de6,29.188,success,Key retrieved successfully
-Read,GET,benchmark_read_ff894b6370554beca1fcdf2f65e9cd17,45.552,success,Key retrieved successfully
-Read,GET,benchmark_read_896d7fd0b7c041098d30cc8f75773e56,46.881,success,Key retrieved successfully
-Read,GET,benchmark_read_5414452b155c4972b6dba631b59538b1,59.477,success,Key retrieved successfully
-Read,GET,benchmark_read_5846cce2d58d413581bb965005efe693,61.014,success,Key retrieved successfully
-Read,GET,benchmark_read_153cd32eb77f4a0a8f752e0b03b7177d,23.721,success,Key retrieved successfully
-Read,GET,benchmark_read_2521b223fdfd401bb28a42a2548543ea,83.848,success,Key retrieved successfully
-Read,GET,benchmark_read_4a7967728bac4a2da4ad3cb3dd14bc1e,45.077,success,Key retrieved successfully
-Read,GET,benchmark_read_75265d02683140a89ed20b47fd3f8797,33.884,success,Key retrieved successfully
-Read,GET,benchmark_read_e5a88de1f9394332ba7bce83a7d0c331,19.125,success,Key retrieved successfully
-Read,GET,benchmark_read_2a8b41c9e2bb4c1ea77655b6dbd2e942,47.636,success,Key retrieved successfully
-Read,GET,benchmark_read_0cb7456ac9fb43a48eeec5988ec3e486,50.902,success,Key retrieved successfully
-Read,GET,benchmark_read_011fd4140bd84b6fabdb22d1b49bf756,22.855,success,Key retrieved successfully
-Read,GET,benchmark_read_2f09612217a14533b8b4d70ab402cc99,60.392,success,Key retrieved successfully
-Read,GET,benchmark_read_1730df53f2024801911829219e681cc8,47.421,success,Key retrieved successfully
-Read,GET,benchmark_read_920e47c591274b8f9438d86ce18659b9,49.342,success,Key retrieved successfully
-Read,GET,benchmark_read_448449be138b41a08c334c42a2e13132,50.308,success,Key retrieved successfully
-Read,GET,benchmark_read_2a048df7ccf2431fbe6f5a8a3a562d38,40.062,success,Key retrieved successfully
-Read,GET,benchmark_read_e1bbfd4ec83d4c77af5b54072e00ec92,53.981,success,Key retrieved successfully
-Read,GET,benchmark_read_adcbed418fed4659afb46f7acbf2f805,22.579,success,Key retrieved successfully
-Read,GET,benchmark_read_e5d30709013a4f63959df81e3f43e083,53.784,success,Key retrieved successfully
-Read,GET,benchmark_read_835fc94ed97d4ccabb643eb1242eb0d5,37.428,success,Key retrieved successfully
-Read,GET,benchmark_read_18a56be1f7c24b67841b8e3afa7ff1e9,36.04,success,Key retrieved successfully
-Read,GET,benchmark_read_15d49c6d56e547eb8a06796d96d723ef,41.468,success,Key retrieved successfully
-Read,GET,benchmark_read_a8e294235c894d73965f29a88296bb39,10.958,success,Key retrieved successfully
-Read,GET,benchmark_read_008d869ca9e44873b38fdfc96947e8f8,34.853,success,Key retrieved successfully
-Read,GET,benchmark_read_465581d4abf54784a5fe13298ac5a7e2,50.287,success,Key retrieved successfully
-Read,GET,benchmark_read_5516f8289cbf4d6e8fe56cea9baf82d6,36.993,success,Key retrieved successfully
-Read,GET,benchmark_read_22e6dde9d993473ca5e9b26bf95bb85a,48.14,success,Key retrieved successfully
-Read,GET,benchmark_read_5b8e59dcfa7d4a7780fbc8b0b77dd16e,28.649,success,Key retrieved successfully
-Read,GET,benchmark_read_b51b649432d1438a9a24f8777d042c41,49.655,success,Key retrieved successfully
-Read,GET,benchmark_read_d3ab1f0c07104f12bec57db165c5c639,20.086,success,Key retrieved successfully
-Read,GET,benchmark_read_a21af0b260784405a1894e8ecf7298a5,42.584,success,Key retrieved successfully
-Read,GET,benchmark_read_fbee3c411ea54c408f87a74b9c0940c4,57.893,success,Key retrieved successfully
-Read,GET,benchmark_read_5dae48c45e464eb0b579a6a91089ede4,22.426,success,Key retrieved successfully
-Read,GET,benchmark_read_57a423515c324804910504f3bb48201e,12.934,success,Key retrieved successfully
-Read,GET,benchmark_read_23cee0a78a7c406386e91c035f6a4489,35.286,success,Key retrieved successfully
-Read,GET,benchmark_read_d7cb944964fb4d9ea5929964b372eb44,27.206,success,Key retrieved successfully
-Read,GET,benchmark_read_f2412aa21a3d41728d9e6cfbbbcd4a7b,37.977,success,Key retrieved successfully
-Read,GET,benchmark_read_dd5d9dc27b6d4adfbd7b76cebef4039b,59.839,success,Key retrieved successfully
-Read,GET,benchmark_read_23a20057779b458286834497d8b88b73,27.746,success,Key retrieved successfully
-Read,GET,benchmark_read_3cef725bfa8347379c1285a3fb7a44b3,44.418,success,Key retrieved successfully
-Read,GET,benchmark_read_d9d1770034d74a8195f5159715fedbd9,32.16,success,Key retrieved successfully
-Read,GET,benchmark_read_062221da0d884e77a690d72be6b6f32d,61.092,success,Key retrieved successfully
-Read,GET,benchmark_read_890e412bc9804bb9b5b04aba0a7ddba4,23.231,success,Key retrieved successfully
-Read,GET,benchmark_read_2f3159bced2e4be39f39ff1402fed916,33.966,success,Key retrieved successfully
-Read,GET,benchmark_read_073b78aad8de41b5b30d9d47854de4ca,23.304,success,Key retrieved successfully
-Read,GET,benchmark_read_efb801f912984d62a117383453048537,42.633,success,Key retrieved successfully
-Read,GET,benchmark_read_3993b189e95d4fe0934100785a8d8a0a,22.449,success,Key retrieved successfully
-Read,GET,benchmark_read_8bbcb743dd834fd188df21219feebe5a,19.157,success,Key retrieved successfully
-Read,GET,benchmark_read_2d2ca6163da54b948551d17cea449432,36.147,success,Key retrieved successfully
-Read,GET,benchmark_read_51bcdc38ca414f6da5771221cab1ff98,10.805,success,Key retrieved successfully
-Read,GET,benchmark_read_d39f3ba6924e471e9f8ff4b581eac54d,32.2,success,Key retrieved successfully
-Read,GET,benchmark_read_b4d91319ac984b86b0602d0b48616fc4,62.305,success,Key retrieved successfully
-Read,GET,benchmark_read_d533d852a88d420184da94db0e77a6a2,52.018,success,Key retrieved successfully
-Read,GET,benchmark_read_140b070e12264de3ae6cdff5766830a3,33.512,success,Key retrieved successfully
-Read,GET,benchmark_read_5a455ee76ecb465ea74db50778734083,32.409,success,Key retrieved successfully
-Read,GET,benchmark_read_3c15b5e5697942e29dcb441f179db590,20.853,success,Key retrieved successfully
-Read,GET,benchmark_read_21cbae6441d24c0e8fd094bc669a4b71,32.383,success,Key retrieved successfully
-Read,GET,benchmark_read_10c5a52d3cba46a78877e03abb950c7f,52.889,success,Key retrieved successfully
-Read,GET,benchmark_read_faf797f64a4546c6a1ad4fcd29f0ac33,40.687,success,Key retrieved successfully
-Read,GET,benchmark_read_0422d189c62544cb8af41cfa22617a19,22.751,success,Key retrieved successfully
-Read,GET,benchmark_read_acc7a9c5b0154346949a29fe31ea80be,59.731,success,Key retrieved successfully
-Read,GET,benchmark_read_5ee6943f81284508b302109ee02c18ca,46.778,success,Key retrieved successfully
-Read,GET,benchmark_read_de423fd2f79c4f91a9d98bfbb53bb1b5,30.207,success,Key retrieved successfully
-Read,GET,benchmark_read_ec7eb5474a434eada2be4d15a75f97f7,20.755,success,Key retrieved successfully
-Read,GET,benchmark_read_9df3ce1217c7436998ffa580e5ce0690,35.669,success,Key retrieved successfully
-Read,GET,benchmark_read_7fd1a75d86bd4c17b975f6cbb91e1b60,8.819,success,Key retrieved successfully
-Read,GET,benchmark_read_7850bd04c525492abd4233c409f9b5c4,25.453,success,Key retrieved successfully
-Read,GET,benchmark_read_48066ede8abc48e6988a0aa347694b93,36.699,success,Key retrieved successfully
-Read,GET,benchmark_read_8489c9df3d8846e99beade4a880b2b11,29.716,success,Key retrieved successfully
-Read,GET,benchmark_read_323f341d710949f898509ff8299d5df7,18.404,success,Key retrieved successfully
-Read,GET,benchmark_read_ffc785e4fd154c19950fce1cf94a8467,50.021,success,Key retrieved successfully
-Read,GET,benchmark_read_7776afd1a9c042c5a0b57fcd6421d5d8,58.571,success,Key retrieved successfully
-Read,GET,benchmark_read_77e306840ef94e559474ac34358e8d0e,23.492,success,Key retrieved successfully
-Read,GET,benchmark_read_b4256bb1f1e74f84a1a192b9383dbafc,33.353,success,Key retrieved successfully
-Read,GET,benchmark_read_5cc516e47dda489e93fe1eb6225eccf4,57.89,success,Key retrieved successfully
-Read,GET,benchmark_read_54c26af7242b448aadfa3b59673d5df9,44.813,success,Key retrieved successfully
-Read,GET,benchmark_read_6e570ab16f2d4982960ee725cc9dcae4,29.797,success,Key retrieved successfully
-Read,GET,benchmark_read_3744adec5c3a440186275e614f2e8674,51.113,success,Key retrieved successfully
-Read,GET,benchmark_read_8acff154c0514e1a932491e95366fe58,50.673,success,Key retrieved successfully
-Read,GET,benchmark_read_5cac62fcd9b24953bda7d51986ce6068,20.265,success,Key retrieved successfully
-Read,GET,benchmark_read_734957aca68542bb9f90ed0a331c6def,42.102,success,Key retrieved successfully
-Read,GET,benchmark_read_97ad39de460e4737aea4a4605fd2bcad,6.679,success,Key retrieved successfully
-Read,GET,benchmark_read_b3b42f7dfbfb4af096be2888f72d7fe6,60.782,success,Key retrieved successfully
-Read,GET,benchmark_read_77e927afda5044d287b61529eaab2cf9,62.089,success,Key retrieved successfully
-Concurrency,SET,concurrent_0_d5f3f01b60bb47d18542488375224c06,34.426,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_15675aebbe824901a94081641795b1e0,58.559,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_aa58ad23089649b5a0e1923069e4c205,90.228,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_3826c3ce1a1645c8b6371308b1d37d09,117.489,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_3156533749144ced8271fa09ded479ca,140.142,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_05aa3c86cac84cb9a73bd974b8c93f6d,164.501,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_eca6c5f094394408b59b7efdb2e73d91,176.039,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_d25909f2f4e34114b6df010f8a349c51,201.991,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_f70405076f0c494f85ec2e0be6032e61,212.388,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_93f7eecf1dad4e5b876e2ad5e87441d8,226.274,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_e8855ed0df0d4562b90a05d4951a5733,212.832,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_01aefbb0cc404fe08e3389c9d639a008,214.107,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_e855d03e483543b4895d830d1349d007,209.346,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_f1db09b4011a4159bd7069233462fb38,206.132,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_e47b0b76a5a34124a329376316289ef5,206.183,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_23c83b9460734864bc3ac321b4938cc0,207.208,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_55dca66005764d2aa2c498a8a7ba08c7,209.225,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_8093527627ac4195b98c67c3ee9ce06b,223.517,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_de33d3b38f854fe0b4da7556aac4ad47,234.94,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_3b747494bfd145dc9d2bb5e851b32af0,243.717,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_7c925e2017ec40b1853a71b58711d40d,253.115,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_2ca044e7e7ce4c2b8549d0f95df9193f,252.373,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_84fa6445d4c24700a908815aa5cdcc0e,256.752,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_99a8e8a245e647758fffba252165563a,257.093,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_eaf7c671f75d45a3b23bc5325ab93f92,259.328,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_bf1e3c86dc7847fd8630670e2e6b6257,259.069,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_f141db54a6b04b82940a5656f638ad7a,261.567,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_ea950c66204944bca9b5434fec24e997,247.439,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_7cbcc5f1adcf4f28a5287514762e0e6f,250.609,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_e368d6de2c97466e95bfe356ae2a40a0,257.328,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_6bd8bb6ce3df466382d2dfa903843bb6,250.047,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_1c2b900106fd49ddb1fd4f29347de679,246.664,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_3e03613970014e4ca98308369471f2e4,231.061,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_00043e3d3c0b4038a938ebb596acde59,228.909,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_ed897b454ced4f078d8142789555dec5,234.327,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_1f340d498d3b4b4b896f5a92ad6ba581,291.534,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_8f9bda2b7b1344beab77bb2c0102ebbf,296.203,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_d0d0b590840a48f5b4c5c6459f823e0f,289.343,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_a22a632cd2874e26a6214352bd9cf2b4,284.004,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_1fbb1bbf48cd40139b3505a32ce845b5,276.616,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_80494adbeac94cb7af339da9e57f75f1,286.525,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_af60d167048a48f6aae63ae0b50424e5,283.801,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_4b89167a5a134512b7e92334e60749c6,298.014,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_340d8cc95375403bb1a09eedcd7636e0,299.842,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_fec5e5570fe14776bc89f99386f0b6f0,293.51,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_0fcdc5f0047d4d57bb7c00394bcae413,237.547,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_24c30d6926c2479a93a4453ca074bf7a,254.535,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_6bb9e375bd8d41a1a98460f28d07d036,284.89,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_9cc9650d1c614f8e86c98672dcec3ed5,292.562,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_643098c61a164747a52528f74bd76efb,291.798,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_8fbc78be15fc47c2a2fb5f0125c99b84,284.034,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_7be89083b693434c9da5cef7d01ef0f4,278.259,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_0b99714086314ec5a61fb28699c5219a,271.711,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_97215c78328d4d8d9d0139baa5aca55b,272.586,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_ec1cf55964c647119af51382ea1018b3,263.722,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_86d308fe5eae43e3b840c7f6f4707579,251.597,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_531fc9798dd74f2fa5c11d959b1c1a77,228.046,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_1b48236308b64b749a2a7721c71cc332,193.462,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_04f3e78c03d64c4f8835fde7ffc65c33,179.153,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_c1c1c9cbcedd4956a8d7451bf6fa9f76,183.469,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_4a898bf22cc84258b22e3f2f04aa3d8e,177.115,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_92a4323eaaa14199adc436548f23eb06,185.315,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_e14c28b27c864779a98f6f8585251da1,189.487,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_6332a04e77f44f888b758796b7761ad4,177.161,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_dbdf0338f0c340799ddc7e7dd30be2e7,177.054,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_2fd232f0b21e4a73befdb479f9c703d8,176.059,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_5e9ac597ae7148aa95941032026205de,248.742,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_f4e9ce7e92a64bcca09f26e7cc4469a8,246.126,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_ef941b9be45544d3bfa290c119878851,252.784,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_7f03c579776d42eca8416a844cd9e435,246.993,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_0c4f62e610894dc5942d85ad6070ed3f,249.839,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_78aca80dfe5c4d52974e6ced9f6435b8,250.296,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_fd7f1244b3ba48e298774d34e0aa1daa,237.398,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_03af6b3f916a48af9eb91d946668bf2b,235.834,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_7e876bf3e07f4152bed4f20d9c35948c,242.917,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_d3c63703d1ee4a7b8930f45c897b1f74,226.67,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_eb1657899eec4141b2a9fb9afbecb113,181.239,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_2e351992a0bd4be6af43a3a65dbed035,184.564,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_f0a3987d21b84d55a04d280eaaa499fc,181.198,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_af9d9ff93b9d47f2b7028a1189dcff6e,182.475,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_524a584f23c2438f8c4fe84141a33751,177.145,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_de64524d179e4a0abe5d7025bed51f4c,175.858,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_d28a91a7320545b2b1101a8c8b38966b,180.063,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_28d47ded45ea42dcbd89db405822123b,192.212,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_5a8cd0a91e094dd49b8fe80d10624bab,188.028,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_c9204f97048a4bf99758bc33ae4bba1b,187.362,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_70cf02316c9446aab2db69ed6a47fd41,186.069,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_9d3d69f6f20d4b8db7cee8a7eabe1232,169.912,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_0c4ddbcc4b974b3e8322fb4825a9a42c,163.629,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_cc9edf4b78fd4f4a97980cb5ca7d0ff3,154.853,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_54265717521b4f6c9baff6293393070a,175.793,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_4960556cc10d477da4e4afa51e232243,172.724,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_cc58284238ae461591ffe645ce706219,186.489,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_24988b7cc3ab4635b1fdca3176c1f77b,174.338,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_443d0b2dd22b436a9f3ab84de33c4a57,244.835,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_cf89d779c804427c8e1c8d0edbf25223,265.236,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_fabba31d6cb34536a8b4e24d896c8a99,285.462,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_45fda514ca8d4eceb1df2475aff2dedd,297.195,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_859fc2753d7d499fa0eab27c4622856a,301.924,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_3dcc7fddb08449f79a01034a978a5c27,329.479,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_2031cdf902cb4cbabfca7497cb84c222,306.353,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_1443a18de0be4b01ab38bcc2df30d156,301.833,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_9e26c40c1701407fbf7dc8b8ce6b0861,290.249,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_82f626309cb3428f960db13531865ebe,291.467,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_ba245a455482421d89d8c5c20782960a,216.135,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_5d611ee42cb441498e55ab2a7ca14265,196.576,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_c74a3b9326bd4eb7b2c621639c45515e,186.265,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_b81f22b781344071ab70c947542058c6,187.437,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_8c8b1fb1babf4e68bb703f2895733553,171.052,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_271eb030c2a84538a52a202d214bd0cb,171.398,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_1dd47d32da894c88a0cecabc6860392e,161.742,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_cfbdd75044df46ad9c0084f6be86b2eb,159.561,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_a95e92c7ad63408dbdf6a3167f20a0e4,175.165,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_df3ebc4616db4550b4a8b43837785525,188.527,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_55374d78c5c7483e89dfb6588b43b2cf,203.107,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_0d61fd0d7b264f58afe50909b5170422,206.974,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_6525218ebf834774a450ff3e871ee929,196.884,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_cdd0aeb4695e4d5a83f0361d1fafba92,205.788,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_22043aca191942e38d26df5ca28646a0,226.659,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_b0517347bada443682e5d05d87d664c1,232.809,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_bc7d000e5f464458af63e3b757efac13,250.064,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_91c352e042d241bc9e7b9c3e904d3020,263.462,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_bc656ea70d304ce1b6a48a7698a07f38,249.619,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_271989b419ea4b3bb71a7dc63124aa01,239.116,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_0d6d22c1a6394f01851afaf51ee2791b,223.493,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_ddcfac4748b741a990dd285d169e3f2b,234.371,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_0183446b6d194f3a8cbacb4b3615f7c4,243.148,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_e490443f472b44c58d93343a1c17e007,226.747,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_33dc85e9caf545f1833a0f5f1ddff266,246.096,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_cbc5068c2c05462ab3784578ef25ab2e,255.874,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_ba4c0100aaf445bba73c70d81a1e712c,258.769,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_4b2e10e6603749328ed210b2e9649ef4,252.614,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_fa5e9c406977493ab840586026118a3d,265.05,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_11157bdd1468477d8b5d12badeccf1f6,284.844,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_f3f5e4808a80435cb023f7d11ef43336,285.426,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_6be8ea232ee44e6a91d3ad43662c005d,271.684,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_10be06a2e9a342e18b1d91168253794a,282.917,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_714f56d1ab884360944388d858de067d,298.555,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_ac7dac824db74b0e81918ffbe0378598,271.204,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_f1784f63669a48f1b294128dd89a581b,259.804,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_6cc12851942a4bdf83639f160558b78a,262.92,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_bf5845402a804b8db1230df71d04f3ae,279.287,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_238d5c56cf594993b3131804e81357e9,265.217,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_096f8e84f8654787a63a244bd7c7bc03,245.521,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_ca818f31133348d7a286a583d8bd514b,249.024,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_69ea2441e2504c7e96a4bad89098fb32,248.461,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_f991e6ec654d43359f6e74991c6e6e46,228.597,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_4787ad2ec9284017ba2988b5115c5fcb,217.269,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_ac08802ba642437faef711c799ead9d3,204.606,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_664047436eec4f0c8ee16a93f743b38d,217.008,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_c8f21546cbca4b119261107e588d6749,209.433,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_c72ba50c198949d8bf62ad8c3b646012,192.214,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_b90738331083444f94d2ac494ed30c48,184.543,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_e84844db524640218f9bebf5b01ee6bf,180.854,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_e5ecc16c2ff64619b3a9ecea4703f385,163.736,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_481722183554451a9a28fc791b991c7d,190.049,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_845b060a1a5f4f609e3210cc4c11f769,177.762,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_53fcc3273e4240329a73f64548b8509e,175.49,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_259e63139f7b445ba14378fdec1dc44f,174.953,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_c066e7078a97415694e080174ca98d6f,167.803,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_54974b180a254c3089dc94fda79494a8,155.251,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_501b04cf084c4bb5a6170aa87a21a6af,148.757,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_fbf8c238e15b42e6a7d2cd1cac5ec417,156.598,partial_failure,SET did not complete on all storage nodes
-Concurrency,SET,concurrent_7_4988b53abe4f45daa606e2f8308384ba,163.464,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_178dcd4038be4597a1981746110c4b81,200.001,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_2165e29f57204930a27f0393538082c6,190.31,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_38d66ffe85b540c49833b8774b1b1d22,192.221,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_4d293306d4fd4d7b90f1abfc8e691b05,203.236,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_bfae2cc9849042b7965cac0eb4f5f1da,209.459,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_3689c1cc46004661979a6680fe8e36ed,199.234,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_64129f33ae224cdb9b32851686703607,198.444,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_76914d6512044b74ac5893b682a9ac38,201.172,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_c19351a907e74cefbd678896afc8d65f,196.222,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_491e01700d2643bcb13dfcb222dca5d5,179.292,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_7740992393b8439692ee8589b29903d7,169.947,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_8d5c0c3e5703466e9d9f282b30dd374e,168.072,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_67412cb466da4280884e2b9789fedabd,167.244,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_6bd9b1ec19d64913951006cbfb411175,148.171,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_cf253998f3ee47abab7fea8b4b2b4c3e,156.417,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_a469d5df28d849eab7f7eeebe6f0ee66,161.942,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_b7ea3c91a8cc4fa6b7412980ee71d44d,183.756,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_541d9a09464e4f3f8516284e4e9c53e2,202.354,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_83db4b81219f47c28b5cafaf0f4aa563,211.074,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_85463341d00745a5bfb3064c936aa4e6,204.629,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_c8d08f4d9dcb4ea0ad3ee82c8e9a84fc,235.002,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_4cdebf42fea14ae0b996f27bbf52eb32,234.363,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_56884369cbf94e42b58e59f5cb156727,242.402,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_f5e2e8c08de1436ca346817516543ed7,247.872,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_f961c68326ab40e1b00107351b26dd70,231.331,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_78387ade17314c979e332701046400bf,232.254,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_0_1b55852c1ef541e58e746a0f00ad3dc3,222.461,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_2_c503adf399684ba4bb942992d71b5325,264.885,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_1_cc1dfaf5269f4284bdb568b566967166,270.854,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_3_69980756242f411eb278fc423b94ebc1,275.574,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_7_bf0e4a5e4fd749cf8118bb0cb7f268a4,281.428,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_4_4e1a2de6f97f4de387d372e4742d2560,276.893,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_6_ed75e71e16d14f9db59b23908afd3a72,268.201,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_5_039f22d4acdb42619901ac1306556d73,270.547,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_9_151f2d988b1a4a469bf973a106fbcdbd,284.76,success,SET completed on all storage nodes
-Concurrency,SET,concurrent_8_9232ff894691425d97536c2eab4a11d7,286.777,success,SET completed on all storage nodes
+benchmark,operation,key,response_time_ms,status,message,successful_nodes,failed_nodes
+Write,SET,benchmark_write_24fe8abb063d4cbebb2bdbc9f33e9fec,197.729,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_1b6bd976053943b7bd39be510dda9d54,120.273,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_549a445ad47d4d548404c59e4ca236dc,104.65,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_b9aa8e239c3844a2a8ad724fe309087e,110.277,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_0245456d346a4471acadb9706c2f3df3,93.005,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_e303273009e346fc9d16521b913c0639,89.892,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_13aaee5ecb6d411c9ac23f012fe8d374,98.44,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_501a57a7cbff478996d09e178fbac125,97.61,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_4ccfe30d5566492d851d6933a8729a16,97.396,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_8d4feac2a78f416fb2840834e64a28d4,124.111,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_cb03c1c3069f4ae5831adf32253199a6,103.926,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_3a55b3f50c0a4effa08a43baf63e4e15,95.536,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_7b89a2e918d24541b7707e17d48e8d13,94.751,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_8ddd524095f64dceb6a8f8e807383680,87.371,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_ae655ba7437a40e891c7beec15b64a42,118.814,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_2fa62e5b8be04e36bd51280401766936,115.923,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_58c3d7cd4d8745038e32742b5a950d93,98.033,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_40bdea69f26d445cb2c4d14a7f4b94a7,94.734,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_42ea3f3a7dda41088a88000038357ed2,96.557,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_685837d41a16484bbf57e411cdd9f243,75.037,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_d78563c7a58a4191bf3124a88d656034,89.479,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_60c66745c814409688103b0d45689b71,108.464,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_b4868040437a4cefaf1c259384aadf6e,101.507,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_8d3eb86491f9469b8ceca1cf54e44ac6,100.875,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_b7d37ea6c6b444898addeb88ca500a7c,119.79,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_2e54b915075b4e4da37bd83d216ecad4,104.944,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_1d922589ffe644c890cf2cffef2d4fca,110.574,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_59d938758eae45d3b132744d8704126e,97.526,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_47fce0c69b4b4e43a2ff3f05606fb589,99.953,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_a535a1a6e9104d8fb792cda387148401,99.596,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_953ebe1fe9704e0bb3f0d089e5dcc0b8,100.553,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_15f754a44fc94ff79d7095076d90e238,116.555,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_512017f8611a4429a15f28d6083f3e8a,96.079,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_dbaf5ad963464087a9d645abd32082c2,98.384,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_1c4c608885474e3b832543b05d8cb533,104.83,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_61d553fe056e416fbdbe2a8ed2c68e9d,89.818,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_90b5a3a0b9e34e12b81181f413ba9fd7,110.091,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_0fdc9d6b46c2490bb26173ec67fd99da,82.891,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_4d0cdcdbaf3b415d86ef038b2884670f,99.268,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_78a315cc00884865bac2dcc122e49327,74.55,success,SET completed on all storage nodes,"['node2', 'node3', 'node1']",[]
+Write,SET,benchmark_write_7e46c21efb7441f1912d8db5cbd429ce,99.07,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_88ea50b67b0140aa818de6b380165c65,89.857,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_57edcf1a996c4aa58d398e4d6329198e,97.646,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_1b9b0527e7f64f7fb054f75dc0d619e9,106.498,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_7fee5e9abe9244b3ba0523e50b239e8f,98.382,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_0ec1c6f5158c4fe2b4ad33ac23477320,87.559,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_71a3ee91e02a493b8f996329e6f40d91,90.928,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_1aa6231e0b2149e2bd6776ce9f831763,79.982,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_4b1fcb670acf43fab35cacffb07aaea4,80.925,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_e6513eebc73a4d6aad6b1f76c4052040,91.203,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_3d958afa600143a9baacfb849e7458df,95.002,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_1302252e6af0423b91bb3ab655900df8,105.008,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_7d8ad0b043834172a3518f725429d6b8,98.013,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_d93643a6b51e472c990a27561b91b5de,90.892,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_82356df4b9874b3b8deab8812c0bfe8f,85.671,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_b8e8602347d8463291556b886ad3e8e6,97.542,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_81ec501450974307a8dcefb109910017,77.587,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_48d7d09fcced414e900a71858ace43ad,85.146,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_286e6bc80ce248f89f02ba9c1261e920,100.199,partial_failure,SET did not complete on all storage nodes,"['node1', 'node2']","[{'node_id': 'node3', 'error': 'node3 disconnected without responding'}]"
+Write,SET,benchmark_write_bbcf1b280a5b481c935bf5ae0df19367,120.071,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_eec5c1e7ce524c8e89a09c0e30e06633,113.862,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_550f7e9c2e2d4d2abec840c80ad643c2,99.349,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_de77083eedcf4651b0a3de1445f4554f,100.143,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_bf98bb8602eb4412b3f49921dca7eefc,100.158,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_9937a2e7c42845038a6bd1cbdd2625a6,108.514,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_15c98705e5b449da8a4c26933db2d7d0,91.151,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_de519414178a42b5a81cfda6c3fb39f3,92.495,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_471fe2d93a9c4c7593b55c789dff70a2,91.666,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_d843e05fc4de4318a5fcd0befbfebb9d,82.202,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_06747d622820453ab608b44c99a3af9c,76.427,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_62172962b90f418c829aadb17efe5bb9,94.584,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_bc7bdcf373c04b6d97d2030c9c67b805,113.242,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_91c06d1f2cff4826abb75b84135ced6a,79.376,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_a2387e92426446efbdf2ac7331de84ca,100.641,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_e3ef1ef4ef88416498b9a1e414e1f622,105.695,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_4ac30dda22d14883acf214549c023c91,87.36,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_d85a76e9181f4e7483b4fa8c8f1310ad,75.665,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_8685c627697e4dc886c24d88a8f40010,4.62,error,[WinError 5] Access is denied: 'C:\\Users\\User\\OneDrive\\Desktop\\distributed-key-value-store\\distributed-key-value-store\\data\\coordinator_version.json.tmp' -> 'C:\\Users\\User\\OneDrive\\Desktop\\distributed-key-value-store\\distributed-key-value-store\\data\\coordinator_version.json',[],[]
+Write,SET,benchmark_write_c55c97201d49437cbba04370956b07f6,109.97,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_0d94125508fd4ab1b046331d5c26960f,110.209,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_3d036af37d6a4b2eacc938726b5c4118,122.106,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_ca4df181d9764f39b672123c7848cd40,99.689,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_97f5a4cdf6f94320809a7558e31f2e8a,111.279,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_7460f1bd6dea4befb5aa0366fd2975f8,101.631,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_52c43032ef134c08aabf3976b28a3945,98.783,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_6cb8c707cfc04ed4b3d56e9ce5094ab8,94.96,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_909018651c6c4a28904ffa249ffba648,113.034,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_c65faaad479343dd9f1e892a781a51f9,101.334,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_55cb98c92d534783bdf53282f73555ad,91.535,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_51f12a85ff22415a8c48d172d3d62b91,103.415,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_8b7178e6f5574d15beab3c92e2ad0347,8.895,error,[WinError 5] Access is denied: 'C:\\Users\\User\\OneDrive\\Desktop\\distributed-key-value-store\\distributed-key-value-store\\data\\coordinator_version.json.tmp' -> 'C:\\Users\\User\\OneDrive\\Desktop\\distributed-key-value-store\\distributed-key-value-store\\data\\coordinator_version.json',[],[]
+Write,SET,benchmark_write_f1e0ee2f14aa49bcaff4a93f14dad440,108.011,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_a44922f5981d424ca53c90b83922bee9,100.28,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_7000f0f9345348a3a743bc2a81cbc8ff,93.312,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_525b1882a1a140cbac0980eb497f390e,145.732,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_46f4d732ebc8402e882a6ad998cf910c,86.241,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_bc9c390a940d4db69e1122fe28a04fe4,83.51,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Write,SET,benchmark_write_dbfa3a8c617443eb84c50de4e20e99ed,86.056,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_f28f9c9ae2d44aba8ee20359c7de8820,111.882,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Write,SET,benchmark_write_81cbbe94223d4cafa7ede0a5bd57c306,80.837,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Read,GET,benchmark_read_a8460f71f5fc4598a21fdc380792f737,44.439,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_97dc602e32b04eaf9f89ff7f85fb5c4b,80.284,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_21e7bb93b36d4539833178ab45330f3d,39.94,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_ea0eb04e19dc4972afdebedc762bf39a,27.904,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_106dc850a37c4bf795a5755f4e56576b,18.616,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_3eb0a2ffd59a49fb83f2985bbbe2f351,33.982,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_7ff2595591bb468a8b884458e5ce3fc8,33.643,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_2b8eeeef72394956948c947fa0fd9792,35.875,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_887266c6c6d2428bb0f5852280eaaf8f,64.481,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_e40939e02a2a475d93d4b6259d675388,36.502,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_d8b0835d43f346d68a6a0b0181c5509a,27.596,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_eb29ca9fbd024c228ad1cf77db6890cc,33.603,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_2c49bc5f48ac4dc58e0b1936491dab2c,47.199,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_ca21b400532a46549c0d7497168ffa9a,19.359,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_62faf50187fc4ae489ff6422d1cff008,32.184,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_bd99c8d01dd04895a9e5537f607b90ae,52.702,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_82aa266e230d4684ba616843445dce6a,58.839,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_4efba2db016b416ebd8f4d48063cd06b,33.739,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_a0f472fb82bf44e7af8266f2bd797ab5,58.693,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_543a7a457d264d39bfb120034961c34c,77.679,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_a8eac50f2ca046a9a243e8874a0fc523,26.079,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_e9b244f241bb4da9885b6a302f235851,24.302,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_c481d35402314040b6ecfd3449bd6921,63.383,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_2a383a1f033e4d5f9e778687f56c0aac,23.643,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_3a54bcf389794406be2305adad1b3125,31.722,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_99945c475ac74e8eb6654d54b0afe9b4,30.959,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_0e887fd80c814ab0aa9dd2c2fe535a10,43.321,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_db7aed19f6e74b26a8122345d471fba7,29.381,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_296ab887fb6f424e991a24fbfd949502,33.166,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_948b791a11bd4ee29fbf307b125974b8,39.758,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_d73fafa61b554801bb0158e2042dcbe5,12.08,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_11b64d2c97f04256aca503260ab70dcc,38.994,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_95bdc6b0bc0a405c9fc661875617f379,53.605,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_1db7785634fc4b8c8ea36ee7281563a3,35.564,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_d4dcffc2b4124c1cb815b3e282fbd237,67.271,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_45f43455bb7f4ab29460afdee8fc6b55,46.398,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_4c509ce17a9444cb8ab66bb526a37a8c,31.53,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_86f0d8a861f341eea67328bde5c36df9,63.162,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_0afc155be6344a8d90b6affb2e4f3a7c,36.366,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_7787f8587c7748deb1ef092458d8ec16,22.471,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_9cb830095b454288be4792ccbcff8e50,27.575,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_642f6c4d90d34301a9e65dae90c39306,33.511,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_408ff2296ff74f8893982d4db31ffb24,55.287,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_f89d6102c6f14c2e83122112bd2c9930,52.626,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_88be5100d2704aa6ac72f67840ae48f1,56.841,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_0c7596818553462b87c42821bdaa07ac,72.741,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_a61cd70615624ff28a71095814e8d2c5,50.862,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_6291ab2c06794bf0905cc60706eaa620,33.941,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_c1f1bf962eb347fca82d52c16d231c50,48.176,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_13d4c723a28240d4a45fa9e230cc34e5,18.868,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_19e6180b7f9c46eb9dc1a8173b39b889,43.826,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_8e4a563cf2034925acccf061832ee21c,52.704,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_f9c1b40523e54adb874a1b3aafd6a76a,46.194,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_79b2355dea164b1ba07ffa7b8d6c7a06,72.372,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_69a689b56aa74cbf8fac767ac6aacb89,65.89,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_de3273b32a5840fd917b64d1c3173cdb,49.3,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_0871051a6a744385ba0dadb2f182eee9,68.021,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_e31008e9b5844f608e155bd806887ece,47.394,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_0b7de18203da4ac69bc2bba4e90109b3,49.907,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_edb8fe433c214ddbbe37d71c9563c538,47.945,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_3aeca0bea64f4534914f7c9947afce23,57.18,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_d3ecf730220449f794e48996e24f7e04,48.366,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_1b2206c21543477bbbaaf22710645722,67.458,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_6ccc3c0be10846dfac7d5825a230dcd6,64.706,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_791099c7e44d4c899c971b2c89e95b11,42.62,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_172cdccfb3624bf3a5458d4f2f401e21,49.225,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_d35119d79dc640e7a917f88742784e94,41.914,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_a727523a3c994f27817b5b1e67913d55,40.556,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_0db4a3adb5a04810a337fe30184de81b,47.146,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_336e38f62c46405791d83c8113f6b497,63.394,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_2e4781921f3146e4b4ed95ed5ae00841,43.787,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_d5552af8e2fb4ecca347580af6b38fdf,40.021,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_564b8d4d0a354f349c5eb484b7649b02,39.332,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_5e1b2c2ac98d4c4c867bec32dd154d3c,39.672,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_5228db2a45714c859e9a445f9fc5869b,51.515,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_ec4451aac3eb4b54aa91828f4db0fe8f,54.084,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_113ffeb3839543f79a9b929909d80aa9,28.493,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_26e9e2818d0e4f539354560684107850,32.577,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_ffac0c9960914df380fef8373d9dbe2d,39.114,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_1d8c7dae1e4a481ca493fc8ab290f278,38.124,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_eab91638de964ce198911ae094dc83af,33.698,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_36db69cb0381483a85d0ca0257147716,54.799,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_dcf02faef0404129b1a942ff764c74b2,58.12,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_ef9853aaaddc40c09db78de35dc5bd7c,62.463,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_d364487b49544eb2b22f739bba118167,38.887,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_c0d8ed7727724c89b2453aa71bab3612,65.218,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_96549d828e2a42c6a07fd1440f511475,37.446,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_084a8b9c37964ae4ba14adabefa1d131,60.38,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_6e868d24d66343e2973d085403fea753,49.524,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_39e192013eb04854ae10be8b18cb4f4d,40.873,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_e7c166b6167f44efbb99a5094fae03b2,26.991,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_2dd38a387ebd481985593eb7a5bcb4dd,62.259,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_47495b8cc35c4965be717408466e7443,36.477,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_790cdb8bc15e4bb08c37f0890f04a136,43.724,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_d3b7e9cf09c0425eaf9ddda05f4f4b2b,51.19,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_29cd047723364f7cb190bad3cca85ec8,24.995,success,Key retrieved successfully,[],[]
+Read,GET,benchmark_read_33f0eb840a314f828f42aaa306a1cbc5,50.302,success,Key retrieved successfully,[],[]
+Concurrency,SET,concurrent_0_b10fe0a41bec41749dbb87f5d1b1b7e8,113.271,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_1_bf63d2d357ac420792ee155ffa72d036,210.456,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_f6fea2cc6a7642cb9b1290643b0bf464,301.331,partial_failure,SET did not complete on all storage nodes,"['node1', 'node3']","[{'node_id': 'node2', 'error': 'node2 disconnected without responding'}]"
+Concurrency,SET,concurrent_5_b478ba2adcb54d50b84b373539a237e6,383.493,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_3_34a5d461c46843ff9c486d562493a18e,467.991,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_6_508583d382984053b1a0b50476fc3104,534.374,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_4_7f6d9fd6e45b42fb8a3c7f34464af9b1,600.4,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_7_a9a12d511fd44dc0a6813e1881c33a18,666.107,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_9_b5c196c1c8754f809195076720c3056c,727.091,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_8_add8995429f549f09830db290817a3e2,781.627,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_0_c6ef04fe641840c9ba67752ca21eb018,734.909,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_1_91fef6f73fa74f27b2a03010a999bb6d,699.071,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_0e2a9982086a40a7ad99034f75ec42da,693.221,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_5_180108375fd54c7692797d706b96a29b,669.967,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_3_d9cc2e8d85384e52a5717788079c1bc1,652.9,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_6_fa4da07002bc453b962a9cb23c6bf3d8,637.441,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_4_a1473238758643d7a13a1f33e5fd2d14,641.687,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_7_f49e494b648d4222ad58f6921bfa38f8,643.294,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_9_dba708f009624eb5a2d6fd2c967a5343,654.532,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_8_81acd37deaeb4ea481e5064ad5d94dd8,674.016,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_0_76f8d41da9ce49bebb75b692f3762cd3,689.681,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_1_abfa98be2e30483c907f704db1e57c80,716.527,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_60e45930bdd241bf86d4b6f2c46e6b58,715.576,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_5_75862f999fa54c2ca222d1afbdab6fe1,731.039,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_3_0e05f8218829472a8fe3a1b27cd3f717,735.717,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_6_505b1e1cbbc44f70b17673d7e61cac2a,762.264,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_4_c628f948538f4e23938d90c45bfc52cc,781.293,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_7_743d6f5fa04e4431a6f33434f4d013da,786.977,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_9_2341ed37421b45d68fc41a073718f2fb,787.027,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_8_799539bfee8644d093c5e543ca86a3a6,789.48,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_0_10ba278e3a524cfaa5b2271c6b24d45c,794.908,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_1_e9b4f23da86b4762917d4d4dafa2ef1e,785.067,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_2_3c85a158c6024e858792a99d8580726d,776.235,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_5_f8952ccc7cbc4bdcbaac0815d9171423,801.776,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_3_7164ba5238fc4c7cb2f83423f0d1f59d,824.213,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_6_fb5d1c252f0d473089fde3e71d2fb383,838.474,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_4_ebc39f6bac184b3a8893cb28abefbef4,835.246,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_7_a978b6035ca64b0caed4a910ba6587f9,839.231,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_9_05f264fd8e6a4120bd690a36149c5c33,848.387,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_8_dd0b2d1bc88d4d2fbe08b59c3250c244,853.081,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_0_2cf1553e29ca4fb7b23f772f85bd9fc8,854.654,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_1_3043a409b53e4943b7b839f7c37828bb,859.672,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_7c2b9c4177f24661a978b20c276d21ec,861.045,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_5_61af1e86f4a54698ab3fd3897aa8729b,847.983,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_3_625606047a584c50aeb4828dcf8cd504,830.621,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_6_d4b8db1c6bfd4063b1ebdcc5b6583e35,814.012,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_4_e18005e694ff4832b9ff1b521136113d,801.419,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_7_482c4bac838540f5a6aa8416e861632c,810.673,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_9_5d763660a9d4413ca13d13dce1f271bd,808.114,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_8_d9988a39c01b46fe80f78bf28965abdc,814.286,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_0_99900f4a699a45a280b06b52ba287452,829.264,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_1_facbf1aceee24ff3a28c6dab7a9e004f,831.561,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_12d50dd997d348ecbfe008798a48f88d,841.775,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_5_8d43e82d83464173b4b9e15264e7627f,833.168,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_3_d88f5a3080b64e4ca639f0c9dfe66e48,849.261,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_6_7f380bcb5d6544098ed6e9bec256458a,860.426,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_4_28d69703ee7f4409bf44afe2036517ab,875.865,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_7_abcd04227c70469d8367cc2bc160ccfc,878.333,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_9_d8401cce64b048d78413226421861294,892.376,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_8_2f9f9a889f86405496be4e5718bd0ab5,885.853,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_0_e44f1bc36ece4e79babefdfd2d5ec1f5,867.754,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_1_a1034a16212a41459b5d4a6e1e02b155,880.848,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_e62a4e98bed141fe90135db7cdb11b8d,883.731,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_5_86a03fc5c645400eaf7955178aeee33a,808.521,error,[WinError 5] Access is denied: 'C:\\Users\\User\\OneDrive\\Desktop\\distributed-key-value-store\\distributed-key-value-store\\data\\coordinator_version.json.tmp' -> 'C:\\Users\\User\\OneDrive\\Desktop\\distributed-key-value-store\\distributed-key-value-store\\data\\coordinator_version.json',[],[]
+Concurrency,SET,concurrent_3_e6957dde685c4b1fb07125c220550ba2,798.383,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_6_fd6253db77864ca2b372dd0fd2014996,796.409,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_4_a77728957ee543dc9a0546aed2ca8efc,795.701,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_7_a669844cff2c40b090e26cf693b9b5e1,805.714,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_9_cdc5f1a14f3d4a198ac2047e40034005,823.431,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_8_b360c194c444451498f2c1b945e649dc,853.329,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_0_78df9260043645ec83235880e88bc48e,910.407,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_1_ac6280dc6d44403781e56cda97337dc5,905.776,partial_failure,SET did not complete on all storage nodes,"['node2', 'node3']","[{'node_id': 'node1', 'error': 'node1 disconnected without responding'}]"
+Concurrency,SET,concurrent_5_1ec05d7895ce4583a009cade027e2e06,900.667,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_e4c61e9ebbb94e8b8e6852c13bc3dbd1,989.406,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_3_f7c4c98539494c0eb6b6d959e571e875,993.38,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_6_31f52744aa274add81c4d692a8197496,1010.335,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_4_15679eb96b474ce991d381a8ce9f78a6,1013.376,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_7_565800a6b79e4f1e991fb55e63a8b3d4,975.887,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_9_65c0028355034a2f8d92be222e85c882,931.405,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_8_6d944493093c4ec1be9f4c32a02c2e0d,899.371,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_0_24ddd32492424fe98f34f3d9b9c31be1,829.206,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_1_f71ec5a385c441a68e3417715b1e127e,797.928,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_5_e41311b0bde94f8e83348bed99174c6f,794.258,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_0b378506359647679cf296826f5ae6ee,774.988,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_3_31af63aae8824a56b2f49476f79a3d4e,744.546,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_6_a09183d84a4e45c3b85f87f2d489b277,703.09,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_4_2136fa383c394bb99bf20eed43834416,671.669,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_7_c5eca7994bb84059a8c2458b1f741a58,666.749,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_9_ca73037bc7db4feea026894a283420d8,662.6,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_8_a2fd65a47d6b443d8b9afbbc69147174,665.67,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_0_3aed45171d4f463a84dac4b03d2c1073,678.773,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_1_f12ca5d440e444bcbe82241f3b7e289b,705.934,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_5_26f0adb32ec94534b063466ba4216ea2,706.62,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_5d74e71dff694aa3b7de022da0d9021c,733.264,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_3_57c2cecd75bf49baa3ea43cf72db534b,764.517,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_6_bbff3492f2d340618e805eadf9ccbf1b,775.858,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_4_1cd12a0545ed473183f930f1f60b7505,797.509,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_7_f3207122e184408e88bec80eb2c65e2b,813.128,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_9_87553bdf8d44451790c74051043c6cec,830.707,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_8_315620cbb164452aa98a5fb8b62a1e2d,829.085,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_0_e803ed2c059e4769b785030389c1c074,830.99,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_1_6c9ee7560aea458bba4dd2a5700c8abb,839.863,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_5_613e4be0bad542f89b2690d018fe1356,856.771,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_3915000e2a32499f862073aa0882a60c,851.384,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_3_c1c755dce5ff4532b938cb940723049b,844.761,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_6_2b5830d32a584222836678376b2b2ece,871.6,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_4_3da8cefda65c406580423b1ddab0b14c,872.612,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_7_25e5f2867c8f47fd96605ab0ac29c955,892.874,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_9_b6d14c04c1a24e0c9f3be0fd7b73b92c,916.746,success,SET completed on all storage nodes,"['node2', 'node3', 'node1']",[]
+Concurrency,SET,concurrent_8_5d021637419443b0a1d2c24a0765ad36,909.398,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_0_1fe1855c712d489fb9adcaf0c654c006,907.806,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_1_364e62ac315340aa8e6e6ce8d9bf3335,887.871,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_5_14deed73fba4488d8734d0d8ac79d3e9,862.657,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_ab175763cd4c434595afa73721d9af6c,871.442,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_3_54b1ead973c8473d811e17319298bedd,885.796,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_6_8c92da0108c74f3e980d28d2793282be,867.051,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_4_116747ac5c7d4b0fad9489def36b7a39,870.989,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_7_6f46d887b7cd4563a49fae9a9c590dc8,866.904,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_9_22b7ba097c8147f5bf73ab036ade9ca9,845.426,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_8_3885804fc5e043cb98691980bf70bda6,863.994,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_0_da5da8877e3b46c09c2f158a5cedd7fa,867.377,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_1_04558ed2fa194936a89f6b69b5941b71,875.067,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_5_05013cba5c65445c8cc868f6dff1eeda,875.135,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_2_97ff97edd0be490a853eebca80016903,872.874,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_3_ba7997742a8c4c48906080f1717f2195,853.415,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_6_717c93ee4c114945a2e732be49b27209,855.911,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_4_ddec3f5448ab47eba4fdd20840533dcc,854.314,partial_failure,SET did not complete on all storage nodes,"['node1', 'node3']","[{'node_id': 'node2', 'error': 'node2 disconnected without responding'}]"
+Concurrency,SET,concurrent_7_43459af2f68c4200937fd94a64532f37,854.176,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_9_edef4c90650e48eda6166349e9c1dcff,858.873,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_8_b5b1450b6c2b4db992e1d23fca139211,859.228,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_0_a6e9265534db4516af478c55e7b6480b,888.704,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_1_c265c5d850a14615bd6c5a2fddc6fb7c,880.088,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_5_8a38312a6f3d4dbfba1ad2f462a87097,887.115,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_ef7503af03934466b9c2e42c04ec75f3,885.354,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_3_90ec7bd7589b4475a11cdd7282462d27,895.114,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_6_62b7b14b198c4227af3e78f08ecacfbb,899.525,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_4_6c3bb77afc77418abb232f8dcf7d1047,897.5,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_7_1a42b14ed05842bbb30cd9c353daaf20,893.906,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_9_e15c9259bbff44b1a49687721cbb9190,893.767,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_8_a0aa29c196fc479db101db903c10f56c,926.588,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_0_02cbe137b9654c3eadc62738f45a6f4a,912.703,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_1_3b9734532d504da98ba10277e5b8ed2f,940.121,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_5_5f6bf9bb3f6e4ae8809e7bd398d525ac,944.726,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_6f31d570c4e94fc69681611a711f12a2,964.747,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_3_fb69cc4580a642d0b1a94aba48be341b,973.938,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_6_54f9aa46bab841959981dbf9d29b6e04,992.474,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_4_1d29e63c1cd94d2b8248d4a7d558a249,1026.939,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_7_d198e3d0b8334111bdad4944f503d2e5,1045.862,partial_failure,SET did not complete on all storage nodes,"['node3', 'node2']","[{'node_id': 'node1', 'error': 'node1 disconnected without responding'}]"
+Concurrency,SET,concurrent_9_202c8125d3814c3cb5ad935cac29ef62,1057.256,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_8_bfafd9b3c932466b92fdb09aed14b7d1,1031.567,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_0_8d555cbabd194ad4ac3a5ffdbe589895,1041.148,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_1_9483ebf2ef3b44c493972ce4dda8e848,1042.79,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_5_4b9a2341ec6240a297c78b842b89d087,1053.158,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_2_bdef08e6847d43a7bc17382799273479,1036.172,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_3_4f13c5775bbf4abc813268a0ba803947,1032.592,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_6_0f744210b9b04965bb2dd7081e4b3f13,1024.807,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_4_b0650720adcf41a0be8fa37c08e5d7d4,997.221,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_7_5a4690e2899545f6a21de120da38cd3e,997.76,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_9_9ed11c497c2145bc906c54f45451ba4c,905.449,error,[WinError 5] Access is denied: 'C:\\Users\\User\\OneDrive\\Desktop\\distributed-key-value-store\\distributed-key-value-store\\data\\coordinator_version.json.tmp' -> 'C:\\Users\\User\\OneDrive\\Desktop\\distributed-key-value-store\\distributed-key-value-store\\data\\coordinator_version.json',[],[]
+Concurrency,SET,concurrent_8_a7de0d100dac4beca8c5cd3787da729c,921.556,success,SET completed on all storage nodes,"['node3', 'node1', 'node2']",[]
+Concurrency,SET,concurrent_0_6e3d0815d3f64ed7aac7a195288691f9,920.998,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_1_28d1aa8cdb164488b48954f5c045862f,975.314,partial_failure,SET did not complete on all storage nodes,"['node1', 'node2']","[{'node_id': 'node3', 'error': 'node3 disconnected without responding'}]"
+Concurrency,SET,concurrent_5_f8ab588a82c34e46b0a913cf8f2eab2f,972.548,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_b4c8201d2b6d44258e17b4d67f9a125e,994.435,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_3_df36293728b54043be1798c994b94cfd,997.204,success,SET completed on all storage nodes,"['node2', 'node1', 'node3']",[]
+Concurrency,SET,concurrent_6_c89f19c6ef8d43678bb426cb22f44840,1020.294,success,SET completed on all storage nodes,"['node3', 'node1', 'node2']",[]
+Concurrency,SET,concurrent_4_c0098faf0eb740f3a43ced25b757b48a,1033.392,success,SET completed on all storage nodes,"['node3', 'node1', 'node2']",[]
+Concurrency,SET,concurrent_7_7d8bba55d1d94b919bb31c64196fe1d1,1032.275,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_9_dff1193e6b754ad9a82c97e160cb9928,1135.324,success,SET completed on all storage nodes,"['node2', 'node3', 'node1']",[]
+Concurrency,SET,concurrent_8_3592708b059e422ea3f4d2969537df7f,1139.824,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_0_9b16a3ed3b1549fbb4c31dba37760310,1157.579,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_1_886e42140dde4732b09ba06ff90c3474,1115.161,success,SET completed on all storage nodes,"['node2', 'node1', 'node3']",[]
+Concurrency,SET,concurrent_5_d1d63742755e44179e4b8365baef27f4,1127.195,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_2_b4da51b79c934519b821bbe5765af1c3,1131.378,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_3_fc2e5bcfd4c441a493d97e018559dea6,1142.956,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_6_141a9a554beb410293e9ba2f8d1a96b8,1138.206,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_4_61a1fa2f1f3e4fc496a0e19ef92f5c84,1174.92,success,SET completed on all storage nodes,"['node3', 'node1', 'node2']",[]
+Concurrency,SET,concurrent_7_115da29bd78c41ab9c874d182536d5b8,1190.43,success,SET completed on all storage nodes,"['node2', 'node1', 'node3']",[]
+Concurrency,SET,concurrent_9_4f73459104674ebf97e7637f343f44bc,1213.9,success,SET completed on all storage nodes,"['node3', 'node1', 'node2']",[]
+Concurrency,SET,concurrent_8_33589362f8a944b485ffdf089a3d6f5c,1221.782,success,SET completed on all storage nodes,"['node3', 'node1', 'node2']",[]
+Concurrency,SET,concurrent_0_a82931d104cd485cb1d720aeae920f68,1223.029,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_1_122ea3ed80e5454cbb6426e933039f59,1255.569,success,SET completed on all storage nodes,"['node3', 'node1', 'node2']",[]
+Concurrency,SET,concurrent_5_a6b7e421a785428aa29bf35bf4779a0e,1351.087,success,SET completed on all storage nodes,"['node3', 'node1', 'node2']",[]
+Concurrency,SET,concurrent_2_7a34e40c431c4836a1644f3852da490f,1372.087,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_3_e195dc497e6c4f26b973b3b30e5a7f44,1379.619,success,SET completed on all storage nodes,"['node2', 'node3', 'node1']",[]
+Concurrency,SET,concurrent_6_6000bc7d297044629ff2c993ad742342,1389.266,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_4_dd52385778ac41e48226143ffa8de5ae,1365.655,success,SET completed on all storage nodes,"['node2', 'node1', 'node3']",[]
+Concurrency,SET,concurrent_7_2cf6b16a828a440dabda58e7f1e2c6fe,1257.271,error,[WinError 5] Access is denied: 'C:\\Users\\User\\OneDrive\\Desktop\\distributed-key-value-store\\distributed-key-value-store\\data\\coordinator_version.json.tmp' -> 'C:\\Users\\User\\OneDrive\\Desktop\\distributed-key-value-store\\distributed-key-value-store\\data\\coordinator_version.json',[],[]
+Concurrency,SET,concurrent_9_6ab3e7709585428d8c6fdf3a1958532d,1232.138,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_8_d9ef1e5a6be045a6995d898db98ff41c,1221.077,success,SET completed on all storage nodes,"['node2', 'node1', 'node3']",[]
+Concurrency,SET,concurrent_0_8898991e5b97497fb11077acf26eee48,1332.493,success,SET completed on all storage nodes,"['node2', 'node1', 'node3']",[]
+Concurrency,SET,concurrent_1_59b33837e98241638c8150e5094c383d,1285.679,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_5_dd76fed633c94b0d8128c7ab23446745,1191.013,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_2_ae52bb6c8a5c46f4b5d7974a34489d06,1182.787,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_3_e127fff259d045eeb5111618510d867b,1185.278,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
+Concurrency,SET,concurrent_6_36abbec77b0f4d5188a93ddaedec923b,1176.431,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_4_ddc24ebefe5a43a69b2af8cd18e42ff9,1176.284,success,SET completed on all storage nodes,"['node2', 'node3', 'node1']",[]
+Concurrency,SET,concurrent_7_903b988944dc44b6b1d9ffb922bb3fd9,1278.954,success,SET completed on all storage nodes,"['node1', 'node3', 'node2']",[]
+Concurrency,SET,concurrent_9_54aa55aee0cc439fa5407554c1248c2e,1282.477,success,SET completed on all storage nodes,"['node3', 'node2', 'node1']",[]
+Concurrency,SET,concurrent_8_d26acd3d900440f49c7518f1d5fb2cc5,1266.541,success,SET completed on all storage nodes,"['node1', 'node2', 'node3']",[]
