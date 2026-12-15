@@ -1,0 +1,148 @@
+DISTRIBUTED KEY-VALUE STORE
+
+Short Report: Mapping the Project to the Three Course Textbooks
+
+Course Project | Team: Fizza tul Aisha, Haiqa, Bisma, and Farwa
+Repository: https://github.com/fizzatulaisha/distributed-key-value-store
+
+1. Project Overview
+
+The Distributed Key-Value Store is a Python-based application in which a client sends SET, GET, DELETE, and STATUS requests to a coordinator. The coordinator communicates with three separate storage-node processes over TCP sockets. It coordinates write replication, tracks node availability, and supports recovery of a node that becomes available again. Each storage node maintains persistent data in JSON files. Version metadata and deletion tombstones are used when resolving replica differences.
+
+2. Architecture and Main Implementation
+
+The application uses a client–coordinator–storage-node structure. The client sends requests to the coordinator (port 8000). The coordinator uses a replication manager and failure handler to communicate with storage nodes on ports 8001, 8002, and 8003. The nodes store their own copies of key-value data.
+
+CLIENT
+
+   | TCP socket request / response (JSON messages)
+
+   v
+
+COORDINATOR :8000
+
+   |-- Replication Manager: writes, version-aware reads, read repair, snapshot recovery
+
+   |-- Failure Handler: tracks node availability
+
+   |-- Health Monitor: checks node availability and initiates recovery
+
+   |
+
+   +----------+-----------+
+
+              | TCP / JSON
+
+       +------+-------+-------+
+
+       v              v       v
+
+   NODE 1          NODE 2   NODE 3
+
+   :8001           :8002    :8003
+
+   JSON data       JSON     JSON
+
+3. Mapping to the Three Course Textbooks
+
+A. Tanenbaum and van Steen — Distributed Systems
+
+The project most directly demonstrates the distributed-system architecture and communication ideas discussed by Tanenbaum and van Steen. Its client, coordinator, and storage nodes are separate processes that cooperate over a network. TCP sockets provide process-to-process communication, while the JSON newline-delimited protocol defines the structure and boundaries of application messages.
+
+Replication and consistency are also reflected in the implementation. The coordinator propagates writes to multiple nodes. Version numbers help identify newer values, version-aware reads choose the newest available copy, and read repair can update stale replicas. Tombstones represent deletions so that an old replica does not simply bring deleted data back. These are practical examples of replica management and consistency challenges in distributed systems.
+
+The failure handler, health monitoring, partial-failure responses, and snapshot-based recovery demonstrate fault-tolerance concerns: one node can become unavailable while other nodes continue to serve operations. The project does not implement consensus, leader election, or coordinator redundancy; these should be treated as outside the implemented scope rather than claimed project features.
+
+B. Hwang, Fox, and Dongarra — Distributed and Cloud Computing
+
+This textbook connects the project to distributed and parallel computing architectures. The three storage nodes form a small distributed storage arrangement: data is handled by multiple independent processes, and the coordinator distributes work among them. The system's use of network communication and replicated storage illustrates how distributed components cooperate to provide a service.
+
+The replication manager sends write requests to nodes concurrently using a thread pool. This is the project's clearest practical connection to parallel execution: independent network operations are issued at the same time rather than waiting for each node in sequence. This is a limited form of parallelism within a distributed application; it does not mean the project is a cloud platform or a large-scale cluster.
+
+C. Kuzmiakova — Concurrent, Parallel and Distributed Computing
+
+Kuzmiakova's treatment of concurrent, parallel, and distributed computing is relevant to the way the project handles simultaneous work. The coordinator accepts client connections using threads, while the replication manager uses a thread pool to contact storage nodes concurrently. Locks protect shared state in the storage and coordinator code, helping prevent unsafe simultaneous updates.
+
+The project also illustrates message passing: the client, coordinator, and storage nodes exchange structured requests and responses through sockets rather than relying on one shared memory space. The storage nodes are separate processes, so communication between them and the coordinator takes place through messages. This connects the project to concurrency, synchronization, message passing, and distributed execution.
+
+4. Concept-to-Implementation Summary
+
+Course concept
+
+Where it appears in the project
+
+Textbook connection
+
+Client–server architecture
+
+Client sends commands to coordinator
+
+Tanenbaum & van Steen
+
+Process communication / sockets
+
+TCP connections and JSON messages
+
+Tanenbaum & van Steen; Hwang et al.
+
+Distributed architecture
+
+Coordinator and three independent storage nodes
+
+Tanenbaum & van Steen; Hwang et al.
+
+Replication and consistency
+
+Replicated writes, versions, read repair, tombstones
+
+Tanenbaum & van Steen
+
+Fault tolerance / recovery
+
+Health monitoring, partial failure, snapshot recovery
+
+Tanenbaum & van Steen; Hwang et al.
+
+Parallel execution
+
+ThreadPoolExecutor sends writes concurrently
+
+Hwang et al.; Kuzmiakova
+
+Concurrency and synchronization
+
+Client threads and locks around shared state
+
+Kuzmiakova
+
+Message passing
+
+JSON requests/responses over TCP sockets
+
+Kuzmiakova; Tanenbaum & van Steen
+
+Persistence
+
+Each node stores data in JSON files
+
+Application of distributed storage concepts
+
+5. Scope and Limitations
+
+The project is an educational distributed key-value store with three statically configured storage nodes and one coordinator. It demonstrates replication, partial failure handling, version-based replica selection, read repair, persistence, and snapshot recovery. It does not implement a consensus protocol, leader election, quorum-based writes, sharding, or automatic coordinator failover. Because there is one coordinator, coordinator failure interrupts client access until the coordinator is restarted. These boundaries should be stated clearly during the presentation.
+
+6. Conclusion
+
+The project applies ideas from all three course references in a practical system. Tanenbaum and van Steen provide the closest conceptual mapping for distributed architecture, communication, replication, consistency, and fault tolerance. Hwang, Fox, and Dongarra help explain the distributed architecture and concurrent execution of work across multiple components. Kuzmiakova provides a useful connection to concurrency, parallel execution, message passing, and synchronization. Together, these concepts explain how the project coordinates independent processes to store and retrieve replicated data while responding to node failures.
+
+References
+
+Tanenbaum, A. S., & van Steen, M. Distributed Systems. Third edition (2017).
+
+Hwang, K., Fox, G. C., & Dongarra, J. J. Distributed and Cloud Computing: From Parallel Processing to the Internet of Things. Morgan Kaufmann (2012).
+
+Kuzmiakova, A. (Ed.). Concurrent, Parallel and Distributed Computing. Arcler Education Incorporated (2022).
+
+Note: This report maps the reviewed implementation to broad concepts in the named textbooks. Edition-specific page numbers and chapter numbers have not been supplied because the course's exact assigned editions and reading sections were not provided.
+
+Distributed Key-Value Store | Textbook Mapping Report
